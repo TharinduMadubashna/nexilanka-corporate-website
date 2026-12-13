@@ -1,0 +1,26 @@
+{
+  "status": 403,
+  "headers": {
+    "connection": "keep-alive",
+    "content-encoding": "gzip",
+    "content-type": "application/json",
+    "date": "Sat, 14 Nov 2026 19:40:19 GMT",
+    "keep-alive": "timeout=5",
+    "transfer-encoding": "chunked",
+    "vary": "rsc, next-router-state-tree, next-router-prefetch, next-router-segment-prefetch, Accept-Encoding"
+  },
+  "body": {
+    "error": "FORBIDDEN: Requires one of [super_admin], user has 'editor'",
+    "code": "FORBIDDEN"
+  },
+  "setCookie": null,
+  "durationMs": 6,
+  "request": {
+    "url": "http://127.0.0.1:3001/api/admin/cache/revalidate",
+    "method": "POST",
+    "headers": {
+      "x-csrf-token": "55fa2c86abdf93ee937047b1b6a38e0889db75d46e75d2fd",
+      "Cookie": "nexilanka_admin_session=eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiIyIiwidXNlcm5hbWUiOiJ0ZXN0ZWRpdG9yIiwiZW1haWwiOiJlZGl0b3JAbmV4aWxhbmthLmxrIiwiZnVsbE5hbWUiOiJUZXN0IENvbnRlbnQgRWRpdG9yIiwicm9sZSI6ImVkaXRvciIsInRva2VuVmVyc2lvbiI6MywibXVzdENoYW5nZVBhc3N3b3JkIjowLCJjc3JmVG9rZW4iOiI1NWZhMmM4NmFiZGY5M2VlOTM3MDQ3YjFiNmEzOGUwODg5ZGI3NWQ0NmU3NWQyZmQiLCJpYXQiOjE3OTQ2ODUyMTksImV4cCI6MTc5NDcxNDAxOX0.mwXUioToVJvf8sSDUnUwj9ahBMvHU5FmMeTAortmL6Y"
+    }
+  }
+}

@@ -1,0 +1,191 @@
+[
+  {
+    "id": "AUTH-01",
+    "category": "Authentication",
+    "title": "Super Admin Login",
+    "passed": true,
+    "details": "Status 200, role=super_admin, CSRF token issued"
+  },
+  {
+    "id": "AUTH-02",
+    "category": "Authentication",
+    "title": "Editor Login",
+    "passed": true,
+    "details": "Status 200, role=editor, CSRF token issued"
+  },
+  {
+    "id": "AUTH-03",
+    "category": "Authentication",
+    "title": "Invalid Password Rejection",
+    "passed": true,
+    "details": "Status 401 401 Unauthorized returned on wrong credentials"
+  },
+  {
+    "id": "AUTH-04",
+    "category": "Authentication",
+    "title": "Unauthenticated Route Protection",
+    "passed": true,
+    "details": "Status 401 Unauthorized returned when cookie is absent"
+  },
+  {
+    "id": "AUTH-05",
+    "category": "Authentication",
+    "title": "Graceful Logout Execution",
+    "passed": true,
+    "details": "Status 200 200 OK returned, session cookie cleared"
+  },
+  {
+    "id": "AUTH-06",
+    "category": "Authentication",
+    "title": "Post-Logout Token Revocation",
+    "passed": true,
+    "details": "Status 401 401 Unauthorized; copied JWT token successfully rejected post-logout"
+  },
+  {
+    "id": "PAGE-01",
+    "category": "Page Content Manager",
+    "title": "8 Core Website Pages Enumeration",
+    "passed": true,
+    "details": "Found 8/8 pages: /, /about, /services, /careers, /portfolio, /products, /insights, /contact"
+  },
+  {
+    "id": "PAGE-02",
+    "category": "Page Content Manager",
+    "title": "Page Metadata Draft Update & Isolation",
+    "passed": true,
+    "details": "Draft updated, published meta remained untouched, has_unpublished_changes=1"
+  },
+  {
+    "id": "PAGE-03",
+    "category": "Page Content Manager",
+    "title": "Editor Forbidden from Publishing Page",
+    "passed": true,
+    "details": "Status 403 403 Forbidden returned for Editor role"
+  },
+  {
+    "id": "PAGE-04",
+    "category": "Page Content Manager",
+    "title": "Page Draft Discard & Restoration",
+    "passed": true,
+    "details": "Draft restored to match published, has_unpublished_changes=0"
+  },
+  {
+    "id": "SEC-01",
+    "category": "Section Editor",
+    "title": "Filter Sections by Page (Homepage)",
+    "passed": true,
+    "details": "Retrieved exactly 7/7 homepage sections"
+  },
+  {
+    "id": "SEC-02",
+    "category": "Section Editor",
+    "title": "Section Draft Mutation with OCC Token Rotation",
+    "passed": true,
+    "details": "Draft updated, published unchanged, new OCC token=f5dea265..."
+  },
+  {
+    "id": "PREV-01",
+    "category": "Draft Preview",
+    "title": "Signed Preview Cookie Issuance & Redirect",
+    "passed": true,
+    "details": "Status 307 307 Redirect, cookie issued, target=http://localhost:3001/"
+  },
+  {
+    "id": "PREV-02",
+    "category": "Draft Preview",
+    "title": "Preview Banner & Draft Mode Rendering",
+    "passed": true,
+    "details": "Preview rendered with active draft preview banner detected"
+  },
+  {
+    "id": "PREV-03",
+    "category": "Draft Preview",
+    "title": "Tampered Preview Token Rejection",
+    "passed": true,
+    "details": "Status 401 401 Unauthorized returned on forged preview token"
+  },
+  {
+    "id": "ISOL-01",
+    "category": "Draft/Published Isolation",
+    "title": "Public Visitor Receives Strictly Published Content",
+    "passed": true,
+    "details": "Public site renders original published copy ('Enterprise Technology &amp; Modern Digital Solutions'); zero draft leakage"
+  },
+  {
+    "id": "ISOL-02",
+    "category": "Draft/Published Isolation",
+    "title": "Atomic Publish Promotes Draft to Live Copy",
+    "passed": true,
+    "details": "Published as Version 43, has_unpublished_changes=0"
+  },
+  {
+    "id": "ISOL-03",
+    "category": "Draft/Published Isolation",
+    "title": "Controlled Test Cleanup & Original Content Restoration",
+    "passed": true,
+    "details": "Cleanly restored original published heading: 'Enterprise Technology & Modern Digital Solutions'"
+  },
+  {
+    "id": "REV-01",
+    "category": "Revision History",
+    "title": "Historical Revisions Enumeration",
+    "passed": true,
+    "details": "Found 44 archived revision(s) in content_revisions"
+  },
+  {
+    "id": "REV-02",
+    "category": "Revision History",
+    "title": "Canonical Snapshot Schema Integrity",
+    "passed": true,
+    "details": "_schemaVersion: 1, entityType: 'page_section', entityId matches"
+  },
+  {
+    "id": "REV-03",
+    "category": "Revision History",
+    "title": "Editor Forbidden from Rollback Execution",
+    "passed": true,
+    "details": "Status 403 403 Forbidden returned for Editor role"
+  },
+  {
+    "id": "OCC-01",
+    "category": "Concurrency Control",
+    "title": "Stale Token Collision Rejection (HTTP 409)",
+    "passed": true,
+    "details": "Status 409 409 returned with code CONCURRENCY_CONFLICT; silent overwrites blocked"
+  },
+  {
+    "id": "SEC-03",
+    "category": "Security & RBAC",
+    "title": "Anti-CSRF Header Enforcement on Mutation",
+    "passed": true,
+    "details": "Status 403 403 Forbidden returned when CSRF token is omitted"
+  },
+  {
+    "id": "SEC-04",
+    "category": "Security & RBAC",
+    "title": "Editor Forbidden from Global Cache Revalidation",
+    "passed": true,
+    "details": "Status 403 403 Forbidden returned for Editor role"
+  },
+  {
+    "id": "SEC-05",
+    "category": "Security & RBAC",
+    "title": "Zero Secret Exposure in Database Audit Logs",
+    "passed": true,
+    "details": "Scanned 475 audit records; zero plaintext passwords or secrets found"
+  },
+  {
+    "id": "REGR-01",
+    "category": "Public Regression",
+    "title": "Dev Server All 8 Routes HTTP 200 OK (Port 3001)",
+    "passed": true,
+    "details": "Verified 8/8 routes on port 3001: /, /about, /services, /portfolio, /products, /insights, /contact, /careers"
+  },
+  {
+    "id": "REGR-02",
+    "category": "Public Regression",
+    "title": "Live Server All 8 Routes HTTP 200 OK (Port 3000)",
+    "passed": true,
+    "details": "Verified 8/8 routes on port 3000: live public site preserved 100%"
+  }
+]

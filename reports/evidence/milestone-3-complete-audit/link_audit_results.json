@@ -1,0 +1,297 @@
+[
+  {
+    "href": "/assets/nexilanka-logo.png",
+    "type": "INTERNAL",
+    "status": "HTTP_200",
+    "referencedOn": [
+      "/",
+      "/about",
+      "/services",
+      "/portfolio",
+      "/products",
+      "/insights",
+      "/careers",
+      "/contact"
+    ]
+  },
+  {
+    "href": "/_next/static/chunks/src_app_globals_162hn9oqc8uss.css",
+    "type": "INTERNAL",
+    "status": "HTTP_200",
+    "referencedOn": [
+      "/",
+      "/about",
+      "/services",
+      "/portfolio",
+      "/products",
+      "/insights",
+      "/careers",
+      "/contact"
+    ]
+  },
+  {
+    "href": "/_next/static/chunks/%5Bturbopack%5D_browser_dev_hmr-client_hmr-client_ts_0fb9-gqu7_t97._.js",
+    "type": "INTERNAL",
+    "status": "HTTP_200",
+    "referencedOn": [
+      "/",
+      "/about",
+      "/services",
+      "/portfolio",
+      "/products",
+      "/insights",
+      "/careers",
+      "/contact"
+    ]
+  },
+  {
+    "href": "/",
+    "type": "INTERNAL",
+    "status": "HTTP_200",
+    "referencedOn": [
+      "/",
+      "/about",
+      "/services",
+      "/portfolio",
+      "/products",
+      "/insights",
+      "/careers",
+      "/contact"
+    ]
+  },
+  {
+    "href": "/about",
+    "type": "INTERNAL",
+    "status": "HTTP_200",
+    "referencedOn": [
+      "/",
+      "/about",
+      "/services",
+      "/portfolio",
+      "/products",
+      "/insights",
+      "/careers",
+      "/contact"
+    ]
+  },
+  {
+    "href": "/services",
+    "type": "INTERNAL",
+    "status": "HTTP_200",
+    "referencedOn": [
+      "/",
+      "/about",
+      "/services",
+      "/portfolio",
+      "/products",
+      "/insights",
+      "/careers",
+      "/contact"
+    ]
+  },
+  {
+    "href": "/portfolio",
+    "type": "INTERNAL",
+    "status": "HTTP_200",
+    "referencedOn": [
+      "/",
+      "/about",
+      "/services",
+      "/portfolio",
+      "/products",
+      "/insights",
+      "/careers",
+      "/contact"
+    ]
+  },
+  {
+    "href": "/products",
+    "type": "INTERNAL",
+    "status": "HTTP_200",
+    "referencedOn": [
+      "/",
+      "/about",
+      "/services",
+      "/portfolio",
+      "/products",
+      "/insights",
+      "/careers",
+      "/contact"
+    ]
+  },
+  {
+    "href": "/insights",
+    "type": "INTERNAL",
+    "status": "HTTP_200",
+    "referencedOn": [
+      "/",
+      "/about",
+      "/services",
+      "/portfolio",
+      "/products",
+      "/insights",
+      "/careers",
+      "/contact"
+    ]
+  },
+  {
+    "href": "/careers",
+    "type": "INTERNAL",
+    "status": "HTTP_200",
+    "referencedOn": [
+      "/",
+      "/about",
+      "/services",
+      "/portfolio",
+      "/products",
+      "/insights",
+      "/careers",
+      "/contact"
+    ]
+  },
+  {
+    "href": "/contact",
+    "type": "INTERNAL",
+    "status": "HTTP_200",
+    "referencedOn": [
+      "/",
+      "/about",
+      "/services",
+      "/portfolio",
+      "/products",
+      "/insights",
+      "/careers",
+      "/contact"
+    ]
+  },
+  {
+    "href": "/services#web-development",
+    "type": "INTERNAL",
+    "status": "HTTP_200",
+    "referencedOn": [
+      "/",
+      "/about",
+      "/services",
+      "/portfolio",
+      "/products",
+      "/insights",
+      "/careers",
+      "/contact"
+    ]
+  },
+  {
+    "href": "/services#digital-marketing",
+    "type": "INTERNAL",
+    "status": "HTTP_200",
+    "referencedOn": [
+      "/",
+      "/about",
+      "/services",
+      "/portfolio",
+      "/products",
+      "/insights",
+      "/careers",
+      "/contact"
+    ]
+  },
+  {
+    "href": "/services#graphic-design",
+    "type": "INTERNAL",
+    "status": "HTTP_200",
+    "referencedOn": [
+      "/",
+      "/about",
+      "/services",
+      "/portfolio",
+      "/products",
+      "/insights",
+      "/careers",
+      "/contact"
+    ]
+  },
+  {
+    "href": "/services#business-email",
+    "type": "INTERNAL",
+    "status": "HTTP_200",
+    "referencedOn": [
+      "/",
+      "/about",
+      "/services",
+      "/portfolio",
+      "/products",
+      "/insights",
+      "/careers",
+      "/contact"
+    ]
+  },
+  {
+    "href": "/services#it-cloud",
+    "type": "INTERNAL",
+    "status": "HTTP_200",
+    "referencedOn": [
+      "/",
+      "/about",
+      "/services",
+      "/portfolio",
+      "/products",
+      "/insights",
+      "/careers",
+      "/contact"
+    ]
+  },
+  {
+    "href": "https://digitalhub.lk",
+    "type": "EXTERNAL",
+    "status": "EXTERNAL_TARGET",
+    "referencedOn": [
+      "/",
+      "/about",
+      "/services",
+      "/portfolio",
+      "/products",
+      "/insights",
+      "/careers",
+      "/contact"
+    ]
+  },
+  {
+    "href": "#web-development",
+    "type": "ANCHOR",
+    "status": "VALID_PROTOCOL",
+    "referencedOn": [
+      "/services"
+    ]
+  },
+  {
+    "href": "#digital-marketing",
+    "type": "ANCHOR",
+    "status": "VALID_PROTOCOL",
+    "referencedOn": [
+      "/services"
+    ]
+  },
+  {
+    "href": "#graphic-design",
+    "type": "ANCHOR",
+    "status": "VALID_PROTOCOL",
+    "referencedOn": [
+      "/services"
+    ]
+  },
+  {
+    "href": "#business-email",
+    "type": "ANCHOR",
+    "status": "VALID_PROTOCOL",
+    "referencedOn": [
+      "/services"
+    ]
+  },
+  {
+    "href": "#it-cloud",
+    "type": "ANCHOR",
+    "status": "VALID_PROTOCOL",
+    "referencedOn": [
+      "/services"
+    ]
+  }
+]

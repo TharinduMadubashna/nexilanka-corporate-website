@@ -1,0 +1,14 @@
+{
+  "status": 200,
+  "totalCount": 22,
+  "pagesCovered": [
+    "/",
+    "/about",
+    "/services",
+    "/careers",
+    "/portfolio",
+    "/products",
+    "/insights",
+    "/contact"
+  ]
+}

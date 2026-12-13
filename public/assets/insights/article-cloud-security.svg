@@ -1,0 +1,66 @@
+
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="100%" height="100%">
+  <defs>
+    <linearGradient id="bgGrad_Cloud Security" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0B132B"/>
+      <stop offset="70%" stop-color="#0B132B"/>
+      <stop offset="100%" stop-color="#040814"/>
+    </linearGradient>
+    <radialGradient id="accentGlow_Cloud Security" cx="80%" cy="20%" r="50%">
+      <stop offset="0%" stop-color="#F43F5E" stop-opacity="0.4"/>
+      <stop offset="100%" stop-color="#F43F5E" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <rect width="800" height="450" fill="url(#bgGrad_Cloud Security)"/>
+  <rect width="800" height="450" fill="url(#accentGlow_Cloud Security)"/>
+
+  <!-- Subtle Grid -->
+  <g stroke="#FFFFFF" stroke-opacity="0.05" stroke-width="1">
+    <line x1="0" y1="75" x2="800" y2="75"/>
+    <line x1="0" y1="150" x2="800" y2="150"/>
+    <line x1="0" y1="225" x2="800" y2="225"/>
+    <line x1="0" y1="300" x2="800" y2="300"/>
+    <line x1="0" y1="375" x2="800" y2="375"/>
+    <line x1="160" y1="0" x2="160" y2="450"/>
+    <line x1="320" y1="0" x2="320" y2="450"/>
+    <line x1="480" y1="0" x2="480" y2="450"/>
+    <line x1="640" y1="0" x2="640" y2="450"/>
+  </g>
+
+  <!-- Central Graphic Motif -->
+  <g transform="translate(560, 140)">
+    <rect x="0" y="0" width="160" height="160" rx="20" fill="#081A36" stroke="#F43F5E" stroke-width="2"/>
+   <!-- Cloud -->
+   <path d="M 45 95 A 25 25 0 0 1 75 55 A 35 35 0 0 1 125 70 A 25 25 0 0 1 125 110 L 50 110 A 15 15 0 0 1 45 95 Z" fill="none" stroke="#F43F5E" stroke-width="3"/>
+   <circle cx="85" cy="85" r="5" fill="#38BDF8"/>
+  </g>
+
+  <!-- Typography & Badges -->
+  <g transform="translate(60, 80)">
+    <!-- Category Pill -->
+    <rect x="0" y="0" width="130" height="30" rx="15" fill="#F43F5E" fill-opacity="0.2" stroke="#F43F5E" stroke-width="1.5"/>
+    <text x="65" y="20" fill="#FFFFFF" font-family="system-ui, -apple-system, sans-serif" font-size="12" font-weight="700" text-anchor="middle" letter-spacing="1">CLOUD SECURITY</text>
+
+    <!-- Main Title -->
+    <text x="0" y="85" fill="#FFFFFF" font-family="system-ui, -apple-system, sans-serif" font-size="26" font-weight="800" width="460">
+      Building Resilient Cloud Workflows
+    </text>
+    <text x="0" y="120" fill="#FFFFFF" font-family="system-ui, -apple-system, sans-serif" font-size="26" font-weight="800">
+      and Security Headers
+    </text>
+    <text x="0" y="155" fill="#F43F5E" font-family="system-ui, -apple-system, sans-serif" font-size="26" font-weight="800">
+      
+    </text>
+
+    <!-- Subtitle / Meta -->
+    <text x="0" y="210" fill="#94A3B8" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="500">
+      TLS defense, automated rollback, and edge protection patterns.
+    </text>
+
+    <!-- Nexilanka Brand Signature -->
+    <text x="0" y="300" fill="#64748B" font-family="system-ui, -apple-system, sans-serif" font-size="11" font-weight="600" letter-spacing="1.5">
+      NEXILANKA PERSPECTIVES • EDITORIAL ANALYSIS
+    </text>
+  </g>
+</svg>

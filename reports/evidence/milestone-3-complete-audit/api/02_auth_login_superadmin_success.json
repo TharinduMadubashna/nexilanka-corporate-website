@@ -1,0 +1,14 @@
+{
+  "status": 200,
+  "success": true,
+  "user": {
+    "id": 1,
+    "username": "superadmin",
+    "email": "superadmin@nexilanka.lk",
+    "fullName": "Nexilanka Administrator",
+    "role": "super_admin",
+    "mustChangePassword": false
+  },
+  "hasCsrfToken": true,
+  "hasCookie": true
+}

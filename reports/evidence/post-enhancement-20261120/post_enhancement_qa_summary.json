@@ -1,0 +1,285 @@
+{
+  "timestamp": "2026-11-20T13:21:18.908Z",
+  "environment": "http://localhost:3001",
+  "pagesAudited": 8,
+  "viewportsAudited": 4,
+  "pages": {
+    "home": {
+      "path": "/",
+      "viewports": {},
+      "metrics": {
+        "allImagesCount": 2,
+        "brokenImagesCount": 0,
+        "images": [
+          {
+            "src": "http://localhost:3001/assets/nexilanka-logo.png",
+            "alt": "Nexilanka International (Pvt) Ltd",
+            "loaded": true
+          },
+          {
+            "src": "http://localhost:3001/assets/nexilanka-logo.png",
+            "alt": "Nexilanka International Logo",
+            "loaded": true
+          }
+        ],
+        "bgImagesCount": 1,
+        "bgImages": [
+          {
+            "style": "background-image:url(/assets/hero/hero-tech-bg.svg);background-size:cover;background-position:center;background-repeat:no-repeat;background-attachment:scroll"
+          }
+        ],
+        "splitRightLayouts": 0,
+        "contentAboveMediaBelow": 0,
+        "motionElements": 6,
+        "hasHorizontalOverflow": false,
+        "bodyWidth": 1280,
+        "docWidth": 1280
+      }
+    },
+    "about": {
+      "path": "/about",
+      "viewports": {},
+      "metrics": {
+        "allImagesCount": 6,
+        "brokenImagesCount": 0,
+        "images": [
+          {
+            "src": "http://localhost:3001/assets/nexilanka-logo.png",
+            "alt": "Nexilanka International (Pvt) Ltd",
+            "loaded": true
+          },
+          {
+            "src": "http://localhost:3001/assets/about/corporate-workspace.svg",
+            "alt": "Nexilanka International Technology Operations Center",
+            "loaded": true
+          },
+          {
+            "src": "http://localhost:3001/assets/team/avatar-ceo.svg",
+            "alt": "Executive Leadership",
+            "loaded": true
+          },
+          {
+            "src": "http://localhost:3001/assets/team/avatar-tech.svg",
+            "alt": "Engineering Lead",
+            "loaded": true
+          },
+          {
+            "src": "http://localhost:3001/assets/team/avatar-ops.svg",
+            "alt": "Operations & Delivery Lead",
+            "loaded": true
+          },
+          {
+            "src": "http://localhost:3001/assets/nexilanka-logo.png",
+            "alt": "Nexilanka International Logo",
+            "loaded": true
+          }
+        ],
+        "bgImagesCount": 0,
+        "bgImages": [],
+        "splitRightLayouts": 1,
+        "contentAboveMediaBelow": 0,
+        "motionElements": 3,
+        "hasHorizontalOverflow": false,
+        "bodyWidth": 1280,
+        "docWidth": 1280
+      }
+    },
+    "services": {
+      "path": "/services",
+      "viewports": {},
+      "metrics": {
+        "allImagesCount": 2,
+        "brokenImagesCount": 0,
+        "images": [
+          {
+            "src": "http://localhost:3001/assets/nexilanka-logo.png",
+            "alt": "Nexilanka International (Pvt) Ltd",
+            "loaded": true
+          },
+          {
+            "src": "http://localhost:3001/assets/nexilanka-logo.png",
+            "alt": "Nexilanka International Logo",
+            "loaded": true
+          }
+        ],
+        "bgImagesCount": 0,
+        "bgImages": [],
+        "splitRightLayouts": 0,
+        "contentAboveMediaBelow": 0,
+        "motionElements": 2,
+        "hasHorizontalOverflow": false,
+        "bodyWidth": 1280,
+        "docWidth": 1280
+      }
+    },
+    "portfolio": {
+      "path": "/portfolio",
+      "viewports": {},
+      "metrics": {
+        "allImagesCount": 2,
+        "brokenImagesCount": 0,
+        "images": [
+          {
+            "src": "http://localhost:3001/assets/nexilanka-logo.png",
+            "alt": "Nexilanka International (Pvt) Ltd",
+            "loaded": true
+          },
+          {
+            "src": "http://localhost:3001/assets/nexilanka-logo.png",
+            "alt": "Nexilanka International Logo",
+            "loaded": true
+          }
+        ],
+        "bgImagesCount": 0,
+        "bgImages": [],
+        "splitRightLayouts": 0,
+        "contentAboveMediaBelow": 0,
+        "motionElements": 2,
+        "hasHorizontalOverflow": false,
+        "bodyWidth": 1280,
+        "docWidth": 1280
+      }
+    },
+    "products": {
+      "path": "/products",
+      "viewports": {},
+      "metrics": {
+        "allImagesCount": 2,
+        "brokenImagesCount": 0,
+        "images": [
+          {
+            "src": "http://localhost:3001/assets/nexilanka-logo.png",
+            "alt": "Nexilanka International (Pvt) Ltd",
+            "loaded": true
+          },
+          {
+            "src": "http://localhost:3001/assets/nexilanka-logo.png",
+            "alt": "Nexilanka International Logo",
+            "loaded": true
+          }
+        ],
+        "bgImagesCount": 0,
+        "bgImages": [],
+        "splitRightLayouts": 0,
+        "contentAboveMediaBelow": 0,
+        "motionElements": 2,
+        "hasHorizontalOverflow": false,
+        "bodyWidth": 1280,
+        "docWidth": 1280
+      }
+    },
+    "insights": {
+      "path": "/insights",
+      "viewports": {},
+      "metrics": {
+        "allImagesCount": 6,
+        "brokenImagesCount": 0,
+        "images": [
+          {
+            "src": "http://localhost:3001/assets/nexilanka-logo.png",
+            "alt": "Nexilanka International (Pvt) Ltd",
+            "loaded": true
+          },
+          {
+            "src": "http://localhost:3001/assets/insights/article-cloud-security.svg",
+            "alt": "Building Resilient Cloud Workflows: Security Headers and Edge Defense",
+            "loaded": true
+          },
+          {
+            "src": "http://localhost:3001/assets/insights/article-uiux-design.svg",
+            "alt": "Designing for Multi-Device Consistency: From 375px Mobile Viewports to 4K Displays",
+            "loaded": true
+          },
+          {
+            "src": "http://localhost:3001/assets/insights/article-licensing.svg",
+            "alt": "Navigating Genuine Software Licensing in Sri Lanka: Best Practices for Businesses",
+            "loaded": true
+          },
+          {
+            "src": "http://localhost:3001/assets/insights/article-web-architecture.svg",
+            "alt": "Why Modern Web Architecture & Static Site Generation Matter for Growing Businesses",
+            "loaded": true
+          },
+          {
+            "src": "http://localhost:3001/assets/nexilanka-logo.png",
+            "alt": "Nexilanka International Logo",
+            "loaded": true
+          }
+        ],
+        "bgImagesCount": 0,
+        "bgImages": [],
+        "splitRightLayouts": 0,
+        "contentAboveMediaBelow": 0,
+        "motionElements": 2,
+        "hasHorizontalOverflow": false,
+        "bodyWidth": 1280,
+        "docWidth": 1280
+      }
+    },
+    "careers": {
+      "path": "/careers",
+      "viewports": {},
+      "metrics": {
+        "allImagesCount": 3,
+        "brokenImagesCount": 0,
+        "images": [
+          {
+            "src": "http://localhost:3001/assets/nexilanka-logo.png",
+            "alt": "Nexilanka International (Pvt) Ltd",
+            "loaded": true
+          },
+          {
+            "src": "http://localhost:3001/assets/careers/collaborative-workspace.svg",
+            "alt": "Nexilanka Agile Collaborative Engineering Workspace",
+            "loaded": true
+          },
+          {
+            "src": "http://localhost:3001/assets/nexilanka-logo.png",
+            "alt": "Nexilanka International Logo",
+            "loaded": true
+          }
+        ],
+        "bgImagesCount": 0,
+        "bgImages": [],
+        "splitRightLayouts": 0,
+        "contentAboveMediaBelow": 1,
+        "motionElements": 2,
+        "hasHorizontalOverflow": false,
+        "bodyWidth": 1280,
+        "docWidth": 1280
+      }
+    },
+    "contact": {
+      "path": "/contact",
+      "viewports": {},
+      "metrics": {
+        "allImagesCount": 2,
+        "brokenImagesCount": 0,
+        "images": [
+          {
+            "src": "http://localhost:3001/assets/nexilanka-logo.png",
+            "alt": "Nexilanka International (Pvt) Ltd",
+            "loaded": true
+          },
+          {
+            "src": "http://localhost:3001/assets/nexilanka-logo.png",
+            "alt": "Nexilanka International Logo",
+            "loaded": true
+          }
+        ],
+        "bgImagesCount": 0,
+        "bgImages": [],
+        "splitRightLayouts": 0,
+        "contentAboveMediaBelow": 0,
+        "motionElements": 2,
+        "hasHorizontalOverflow": false,
+        "bodyWidth": 1280,
+        "docWidth": 1280
+      }
+    }
+  },
+  "reducedMotion": {
+    "nodesCount": 1,
+    "allAnimationsDisabled": true
+  }
+}

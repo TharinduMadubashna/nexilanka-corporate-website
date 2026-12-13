@@ -1,0 +1,85 @@
+{
+  "initialDbState": {
+    "draft_heading": "Concurrent Heading Test 1",
+    "published_heading": "Enterprise Technology & Modern Digital Solutions",
+    "concurrency_token": "fd1a55ac-d53f-47be-b236-b97afd37d850"
+  },
+  "testHeading": "Enterprise Technology and Modern Digital Solutions [TRACE-TEST-1794685219743]",
+  "patchResponse": {
+    "status": 200,
+    "headers": {
+      "connection": "keep-alive",
+      "content-encoding": "gzip",
+      "content-type": "application/json",
+      "date": "Sat, 14 Nov 2026 19:40:19 GMT",
+      "keep-alive": "timeout=5",
+      "transfer-encoding": "chunked",
+      "vary": "rsc, next-router-state-tree, next-router-prefetch, next-router-segment-prefetch, Accept-Encoding"
+    },
+    "body": {
+      "success": true,
+      "newConcurrencyToken": "71f37e17-b9aa-4262-a3e8-22755477a4b7"
+    },
+    "setCookie": null,
+    "durationMs": 4,
+    "request": {
+      "url": "http://127.0.0.1:3001/api/admin/sections/1",
+      "method": "PATCH",
+      "headers": {
+        "x-csrf-token": "0a754f732929cb9d85a36c99454a57c260359963f596d0ed",
+        "Cookie": "nexilanka_admin_session=eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiIxIiwidXNlcm5hbWUiOiJzdXBlcmFkbWluIiwiZW1haWwiOiJzdXBlcmFkbWluQG5leGlsYW5rYS5sayIsImZ1bGxOYW1lIjoiTmV4aWxhbmthIEFkbWluaXN0cmF0b3IiLCJyb2xlIjoic3VwZXJfYWRtaW4iLCJ0b2tlblZlcnNpb24iOjksIm11c3RDaGFuZ2VQYXNzd29yZCI6MCwiY3NyZlRva2VuIjoiMGE3NTRmNzMyOTI5Y2I5ZDg1YTM2Yzk5NDU0YTU3YzI2MDM1OTk2M2Y1OTZkMGVkIiwiaWF0IjoxNzk0Njg1MjE5LCJleHAiOjE3OTQ3MTQwMTl9.9fyHFRTap1qf6JelWP36ZqbyEF-hHyBG4Uj1HwcsXUQ",
+        "Content-Type": "application/json"
+      },
+      "body": {
+        "concurrencyToken": "fd1a55ac-d53f-47be-b236-b97afd37d850",
+        "heading": "Enterprise Technology and Modern Digital Solutions [TRACE-TEST-1794685219743]",
+        "subheading": "High-reliability digital infrastructure and engineering",
+        "badgeText": "QA Verified Enterprise Solutions"
+      }
+    }
+  },
+  "dbAfterPatch": {
+    "draft_heading": "Enterprise Technology and Modern Digital Solutions [TRACE-TEST-1794685219743]",
+    "published_heading": "Enterprise Technology & Modern Digital Solutions",
+    "has_unpublished_changes": 1
+  },
+  "draftAppearedBeforePub": false,
+  "publishResponse": {
+    "status": 200,
+    "headers": {
+      "connection": "keep-alive",
+      "content-encoding": "gzip",
+      "content-type": "application/json",
+      "date": "Sat, 14 Nov 2026 19:40:19 GMT",
+      "keep-alive": "timeout=5",
+      "transfer-encoding": "chunked",
+      "vary": "rsc, next-router-state-tree, next-router-prefetch, next-router-segment-prefetch, Accept-Encoding"
+    },
+    "body": {
+      "success": true,
+      "versionNumber": 26,
+      "newConcurrencyToken": "2a43f83a-772d-466c-a5f3-11cb4d2c5e8f"
+    },
+    "setCookie": null,
+    "durationMs": 4,
+    "request": {
+      "url": "http://127.0.0.1:3001/api/admin/sections/1/publish",
+      "method": "POST",
+      "headers": {
+        "x-csrf-token": "0a754f732929cb9d85a36c99454a57c260359963f596d0ed",
+        "Cookie": "nexilanka_admin_session=eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiIxIiwidXNlcm5hbWUiOiJzdXBlcmFkbWluIiwiZW1haWwiOiJzdXBlcmFkbWluQG5leGlsYW5rYS5sayIsImZ1bGxOYW1lIjoiTmV4aWxhbmthIEFkbWluaXN0cmF0b3IiLCJyb2xlIjoic3VwZXJfYWRtaW4iLCJ0b2tlblZlcnNpb24iOjksIm11c3RDaGFuZ2VQYXNzd29yZCI6MCwiY3NyZlRva2VuIjoiMGE3NTRmNzMyOTI5Y2I5ZDg1YTM2Yzk5NDU0YTU3YzI2MDM1OTk2M2Y1OTZkMGVkIiwiaWF0IjoxNzk0Njg1MjE5LCJleHAiOjE3OTQ3MTQwMTl9.9fyHFRTap1qf6JelWP36ZqbyEF-hHyBG4Uj1HwcsXUQ",
+        "Content-Type": "application/json"
+      },
+      "body": {
+        "concurrencyToken": "71f37e17-b9aa-4262-a3e8-22755477a4b7"
+      }
+    }
+  },
+  "dbAfterPublish": {
+    "draft_heading": "Enterprise Technology and Modern Digital Solutions [TRACE-TEST-1794685219743]",
+    "published_heading": "Enterprise Technology and Modern Digital Solutions [TRACE-TEST-1794685219743]",
+    "has_unpublished_changes": 0
+  },
+  "publishedAppearedInPublic": true,
+  "renderedH1": "Enterprise Technology and Modern Digital Solutions [TRACE-TEST-1794685219743]"
+}

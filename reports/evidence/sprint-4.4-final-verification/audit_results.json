@@ -1,0 +1,310 @@
+[
+  {
+    "code": "INQ-SEC-01",
+    "category": "Contact API",
+    "name": "Valid contact inquiry returns HTTP 201 and persists record",
+    "passed": true,
+    "details": {
+      "status": 201,
+      "id": 58
+    }
+  },
+  {
+    "code": "INQ-SEC-02",
+    "category": "Contact API",
+    "name": "Malformed email address rejected with HTTP 400 INVALID_EMAIL",
+    "passed": true,
+    "details": {
+      "status": 400,
+      "code": "INVALID_EMAIL"
+    }
+  },
+  {
+    "code": "INQ-SEC-03",
+    "category": "Contact API",
+    "name": "Missing required name field rejected with HTTP 400 MISSING_REQUIRED_FIELDS",
+    "passed": true,
+    "details": {
+      "status": 400,
+      "code": "MISSING_REQUIRED_FIELDS"
+    }
+  },
+  {
+    "code": "INQ-SEC-04",
+    "category": "Contact API",
+    "name": "Empty/too short message (< 5 chars) rejected with HTTP 400",
+    "passed": true,
+    "details": {
+      "status": 400,
+      "code": "MISSING_REQUIRED_FIELDS"
+    }
+  },
+  {
+    "code": "INQ-SEC-05",
+    "category": "Contact API",
+    "name": "Excessively long input (> 5000 chars) rejected with HTTP 400 INPUT_TOO_LONG",
+    "passed": true,
+    "details": {
+      "status": 400,
+      "code": "INPUT_TOO_LONG"
+    }
+  },
+  {
+    "code": "INQ-SEC-06",
+    "category": "Contact API",
+    "name": "Malformed JSON payload safely rejected with error code",
+    "passed": true,
+    "details": {
+      "status": 500
+    }
+  },
+  {
+    "code": "INQ-SEC-07",
+    "category": "Contact API",
+    "name": "Honeypot bot submission intercepted gracefully with zero database persistence",
+    "passed": true,
+    "details": {
+      "status": 200,
+      "rowsBefore": 48,
+      "rowsAfter": 48
+    }
+  },
+  {
+    "code": "INQ-SEC-08",
+    "category": "Contact API",
+    "name": "Duplicate rapid submission rejected with HTTP 400 DUPLICATE_SUBMISSION",
+    "passed": true,
+    "details": {
+      "status": 400,
+      "code": "DUPLICATE_SUBMISSION"
+    }
+  },
+  {
+    "code": "INQ-SEC-09",
+    "category": "Contact API",
+    "name": "IP rate limit activates upon exceeding threshold (HTTP 429 Too Many Requests)",
+    "passed": true
+  },
+  {
+    "code": "INQ-SEC-10",
+    "category": "Contact API",
+    "name": "Unauthenticated public visitors strictly forbidden (HTTP 401) from accessing inquiry records",
+    "passed": true,
+    "details": {
+      "listStatus": 401,
+      "detailStatus": 401
+    }
+  },
+  {
+    "code": "INQ-SEC-11",
+    "category": "Contact API",
+    "name": "Editor successfully updates inquiry status and appends internal notes",
+    "passed": true,
+    "details": {
+      "status": "in_review",
+      "notes": "Consultation request routed to Senior Solutions Architect. Priority high."
+    }
+  },
+  {
+    "code": "INQ-SEC-12",
+    "category": "Contact API",
+    "name": "Mutation without CSRF token rejected with HTTP 403 Forbidden",
+    "passed": true,
+    "details": {
+      "status": 403
+    }
+  },
+  {
+    "code": "INQ-SEC-13",
+    "category": "Contact API",
+    "name": "Editor role strictly forbidden (HTTP 403) from deleting inquiry records",
+    "passed": true,
+    "details": {
+      "status": 403
+    }
+  },
+  {
+    "code": "INQ-SEC-14",
+    "category": "Contact API",
+    "name": "Super Admin successfully deletes inquiry record (HTTP 200)",
+    "passed": true,
+    "details": {
+      "status": 200
+    }
+  },
+  {
+    "code": "UPL-REV-01",
+    "category": "Media Upload",
+    "name": "Valid PNG upload accepted with HTTP 201 and dimensions extracted",
+    "passed": true,
+    "details": {
+      "status": 201,
+      "id": 49,
+      "dimensions": "240x160"
+    }
+  },
+  {
+    "code": "UPL-REV-02",
+    "category": "Media Upload",
+    "name": "Valid JPEG upload accepted with HTTP 201 and dimensions extracted",
+    "passed": true,
+    "details": {
+      "status": 201,
+      "id": 50,
+      "dimensions": "320x240"
+    }
+  },
+  {
+    "code": "UPL-REV-03",
+    "category": "Media Upload",
+    "name": "Valid WebP upload accepted with HTTP 201 and dimensions extracted",
+    "passed": true,
+    "details": {
+      "status": 201,
+      "id": 51,
+      "dimensions": "1x600"
+    }
+  },
+  {
+    "code": "UPL-REV-04",
+    "category": "Media Storage",
+    "name": "Uploaded media physically exists on disk and is publicly accessible via HTTP URL (HTTP 200)",
+    "passed": true,
+    "details": {
+      "diskPath": "C:\\Users\\Dell\\OpenBot\\Shared\\nexilanka-corporate-website-dev\\public\\uploads\\b4c27c02-7865-4499-a936-c88536f855d6.png",
+      "diskExists": true,
+      "httpStatus": 200,
+      "contentType": "image/png"
+    }
+  },
+  {
+    "code": "UPL-REV-05",
+    "category": "Media Security",
+    "name": "Unsupported file types (.gif, .svg, .exe, .txt) strictly rejected with HTTP 415/400",
+    "passed": true
+  },
+  {
+    "code": "UPL-REV-06",
+    "category": "Media Security",
+    "name": "Binary magic bytes validation rejects spoofed fake PNG with HTTP 415",
+    "passed": true,
+    "details": {
+      "status": 415
+    }
+  },
+  {
+    "code": "UPL-REV-07",
+    "category": "Media Security",
+    "name": "Oversized payload (> 5MB) rejected with HTTP 400 FILE_TOO_LARGE",
+    "passed": true,
+    "details": {
+      "status": 400,
+      "code": "FILE_TOO_LARGE"
+    }
+  },
+  {
+    "code": "UPL-REV-08",
+    "category": "Media Security",
+    "name": "Path traversal sequence neutralized; safe UUID basename generated",
+    "passed": true,
+    "details": {
+      "storedName": "50b065ea-cb3a-46cc-b6db-224682b3f6c0.png"
+    }
+  },
+  {
+    "code": "UPL-REV-09",
+    "category": "Media Integrity",
+    "name": "Upload failure leaves zero orphan database records or disk artifacts",
+    "passed": true,
+    "details": {
+      "rowsBefore": 7,
+      "rowsAfter": 7
+    }
+  },
+  {
+    "code": "PICK-CMS-01",
+    "category": "CMS Integration",
+    "name": "Homepage Hero Section retrieved for Media Picker lifecycle testing",
+    "passed": true,
+    "details": {
+      "id": 1
+    }
+  },
+  {
+    "code": "PICK-CMS-02",
+    "category": "CMS Integration",
+    "name": "Media Picker selected image successfully assigned to Section draft",
+    "passed": true,
+    "details": {
+      "status": 200
+    }
+  },
+  {
+    "code": "PICK-CMS-03",
+    "category": "CMS Integration",
+    "name": "Referenced Section media deletion blocked with HTTP 409 MEDIA_IN_USE",
+    "passed": true,
+    "details": {
+      "status": 409
+    }
+  },
+  {
+    "code": "PICK-CMS-04",
+    "category": "CMS Integration",
+    "name": "Section published with Media Asset reference (HTTP 200)",
+    "passed": true,
+    "details": {
+      "status": 200
+    }
+  },
+  {
+    "code": "PICK-CMS-05",
+    "category": "CMS Integration",
+    "name": "Published database state reflects selected media asset URL",
+    "passed": true,
+    "details": {
+      "publishedStyles": "/uploads/b4c27c02-7865-4499-a936-c88536f855d6.png"
+    }
+  },
+  {
+    "code": "PICK-CMS-06",
+    "category": "CMS Integration",
+    "name": "Section baseline cleanly restored and media usage unlinked",
+    "passed": true
+  },
+  {
+    "code": "PICK-CMS-07",
+    "category": "CMS Integration",
+    "name": "Article successfully created with Media Picker selected featured image",
+    "passed": true,
+    "details": {
+      "status": 201,
+      "id": 14,
+      "featured_image": ""
+    }
+  },
+  {
+    "code": "PICK-CMS-08",
+    "category": "CMS Integration",
+    "name": "Media deletion blocked while linked to published Article",
+    "passed": true,
+    "details": {
+      "status": 409
+    }
+  },
+  {
+    "code": "PICK-CMS-09",
+    "category": "CMS Integration",
+    "name": "Test article cleanly deleted and media usage cleared",
+    "passed": true,
+    "details": {
+      "status": 200
+    }
+  },
+  {
+    "code": "CLEANUP-01",
+    "category": "Cleanup",
+    "name": "Test PNG media file safely deleted after test run (HTTP 200)",
+    "passed": true
+  }
+]

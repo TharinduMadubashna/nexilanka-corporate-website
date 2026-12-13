@@ -1,0 +1,55 @@
+{
+  "timestamp": "2026-11-16T16:25:06.500Z",
+  "activeDatabase": {
+    "path": "C:\\Users\\Dell\\OpenBot\\Shared\\nexilanka-corporate-website-dev\\data\\nexilanka_cms.db",
+    "sizeBytes": 335872,
+    "confirmedByMutationProbe": true
+  },
+  "sqlStatusCounts": [
+    {
+      "status": "new",
+      "count": 30
+    },
+    {
+      "status": "in_review",
+      "count": 5
+    },
+    {
+      "status": "responded",
+      "count": 4
+    },
+    {
+      "status": "archived",
+      "count": 3
+    }
+  ],
+  "apiMetrics": {
+    "total": 42,
+    "newCount": 30,
+    "inReviewCount": 5,
+    "respondedCount": 4,
+    "archivedCount": 3
+  },
+  "metricsMatchVerified": true,
+  "inquiriesAudit": {
+    "headerTotalBadge": "42 Inquiries",
+    "metricCards": {
+      "newUnread": "30",
+      "inReview": "5",
+      "responded": "4",
+      "archived": "3"
+    },
+    "cardsRenderedOnPage1": 20,
+    "paginationText": "Page 1 of 3",
+    "sampleCard": {
+      "name": "Rate Test 4",
+      "status": "IN REVIEW"
+    }
+  },
+  "filterVerification": {
+    "inReviewFilterCount": 5,
+    "respondedFilterCount": 4,
+    "archivedFilterCount": 3
+  },
+  "consoleErrorsCount": 0
+}

@@ -1,0 +1,43 @@
+# dependencies
+node_modules/
+.pnp
+.pnp.js
+
+# next.js build output
+.next/
+out/
+build/
+dist/
+
+# runtime data (SQLite database, sessions, uploads cache)
+data/
+backups/
+database.sqlite
+*.sqlite
+*.sqlite-shm
+*.sqlite-wal
+
+# uploaded media (keep only the committed seed assets)
+public/uploads/
+
+# screenshots and large report binaries
+screenshots/
+reports/**/*.pdf
+reports/**/*.png
+reports/**/*.jpg
+reports/**/*.jpeg
+
+# env files
+.env
+.env.local
+.env.*.local
+.env.production
+!.env.example
+
+# logs and caches
+*.log
+npm-debug.log*
+tsconfig.tsbuildinfo
+.vercel
+.DS_Store
+Thumbs.db

@@ -1,0 +1,11 @@
+{
+  "desktop_1280x800": {
+    "renderDurationMs": 2353
+  },
+  "tablet_768x1024": {
+    "renderDurationMs": 2500
+  },
+  "mobile_375x812": {
+    "renderDurationMs": 2400
+  }
+}

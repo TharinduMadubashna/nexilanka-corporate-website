@@ -1,0 +1,197 @@
+=== REPRODUCTION TEST CONSOLE LOG: URBAN VPN EXTENSION MUTATION ===
+Date: 2026-11-15T17:06:03.782Z
+URL: http://localhost:3001/admin/login
+Hydration Errors Detected: 4
+Total Console Messages: 8
+------------------------------------------------------------
+[INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[LOG] [HMR] connected
+[LOG] [HMR] connected
+[ERROR] A tree hydrated but some attributes of the server rendered HTML didn't match the client properties. This won't be patched up. This can happen if a SSR-ed Client Component used:
+
+- A server/client branch `if (typeof window !== 'undefined')`.
+- Variable input such as `Date.now()` or `Math.random()` which changes each time it's called.
+- Date formatting in a user's locale which doesn't match the server.
+- External changing data without sending a snapshot of it along with the HTML.
+- Invalid HTML tag nesting.
+
+It can also happen if the client has a browser extension installed which messes with the HTML before React loaded.
+
+%s%s https://react.dev/link/hydration-mismatch 
+
+  ...
+    <HotReload globalError={[...]} webSocket={WebSocket} staticIndicatorState={{pathname:null, ...}}>
+      <AppDevOverlayErrorBoundary globalError={[...]}>
+        <ReplaySsrOnlyErrors>
+        <DevRootHTTPAccessFallbackBoundary>
+          <HTTPAccessFallbackBoundary notFound={<NotAllowedRootHTTPFallbackError>}>
+            <HTTPAccessFallbackErrorBoundary pathname="/admin/login" notFound={<NotAllowedRootHTTPFallbackError>} ...>
+              <RedirectBoundary>
+                <RedirectErrorBoundary router={{...}}>
+                  <Head>
+                  <__next_root_layout_boundary__>
+                    <SegmentViewNode type="layout" pagePath="layout.tsx">
+                      <SegmentTrieNode>
+                      <link>
+                      <script>
+                      <script>
+                      <RootLayout>
+                        <html lang="en" className="scroll-smooth">
+                          <body
+                            className="min-h-screen flex flex-col font-sans antialiased text-brand-dark bg-brand-bg"
+-                           bis_register="urban_vpn_active"
+                          >
+                            <PreviewBanner>
+                            <Navbar>
+                            ...
+                              <AdminLoginPage params={Promise} searchParams={Promise}>
+                                <div className="min-h-scre...">
+                                  <div className="sm:mx-auto...">
+                                    <div
+                                      className="inline-flex items-center justify-center p-3 rounded-2xl bg-white shad..."
+-                                     bis_skin_checked="1"
+                                    >
+                                    ...
+                                  ...
+                            <Footer>
+                              <footer className="bg-brand-d...">
+                                <div className="max-w-7xl ...">
+                                  <div className="grid grid-...">
+                                    <div className="lg:col-spa...">
+                                      <div
+                                        className="bg-white p-2.5 rounded-lg inline-block"
+-                                       bis_skin_checked="1"
+                                      >
+                                      ...
+                                    ...
+                                  ...
+                  ...
+
+[ERROR] A tree hydrated but some attributes of the server rendered HTML didn't match the client properties. This won't be patched up. This can happen if a SSR-ed Client Component used:
+
+- A server/client branch `if (typeof window !== 'undefined')`.
+- Variable input such as `Date.now()` or `Math.random()` which changes each time it's called.
+- Date formatting in a user's locale which doesn't match the server.
+- External changing data without sending a snapshot of it along with the HTML.
+- Invalid HTML tag nesting.
+
+It can also happen if the client has a browser extension installed which messes with the HTML before React loaded.
+
+%s%s https://react.dev/link/hydration-mismatch 
+
+  ...
+    <HotReload globalError={[...]} webSocket={WebSocket} staticIndicatorState={{pathname:null, ...}}>
+      <AppDevOverlayErrorBoundary globalError={[...]}>
+        <ReplaySsrOnlyErrors>
+        <DevRootHTTPAccessFallbackBoundary>
+          <HTTPAccessFallbackBoundary notFound={<NotAllowedRootHTTPFallbackError>}>
+            <HTTPAccessFallbackErrorBoundary pathname="/admin/login" notFound={<NotAllowedRootHTTPFallbackError>} ...>
+              <RedirectBoundary>
+                <RedirectErrorBoundary router={{...}}>
+                  <Head>
+                  <__next_root_layout_boundary__>
+                    <SegmentViewNode type="layout" pagePath="layout.tsx">
+                      <SegmentTrieNode>
+                      <link>
+                      <script>
+                      <script>
+                      <RootLayout>
+                        <html lang="en" className="scroll-smooth">
+                          <body
+                            className="min-h-screen flex flex-col font-sans antialiased text-brand-dark bg-brand-bg"
+-                           bis_register="urban_vpn_active"
+                          >
+                            <PreviewBanner>
+                            <Navbar>
+                            ...
+                              <AdminLoginPage params={Promise} searchParams={Promise}>
+                                <div className="min-h-scre...">
+                                  <div className="sm:mx-auto...">
+                                    <div
+                                      className="inline-flex items-center justify-center p-3 rounded-2xl bg-white shad..."
+-                                     bis_skin_checked="1"
+                                    >
+                                    ...
+                                  ...
+                            <Footer>
+                              <footer className="bg-brand-d...">
+                                <div className="max-w-7xl ...">
+                                  <div className="grid grid-...">
+                                    <div className="lg:col-spa...">
+                                      <div
+                                        className="bg-white p-2.5 rounded-lg inline-block"
+-                                       bis_skin_checked="1"
+                                      >
+                                      ...
+                                    ...
+                                  ...
+                  ...
+
+[ERROR] A tree hydrated but some attributes of the server rendered HTML didn't match the client properties. This won't be patched up. This can happen if a SSR-ed Client Component used:
+
+- A server/client branch `if (typeof window !== 'undefined')`.
+- Variable input such as `Date.now()` or `Math.random()` which changes each time it's called.
+- Date formatting in a user's locale which doesn't match the server.
+- External changing data without sending a snapshot of it along with the HTML.
+- Invalid HTML tag nesting.
+
+It can also happen if the client has a browser extension installed which messes with the HTML before React loaded.
+
+%s%s https://react.dev/link/hydration-mismatch 
+
+  ...
+    <LoadingBoundary name="login/" loading={null}>
+      <HTTPAccessFallbackBoundary notFound={undefined} forbidden={undefined} unauthorized={undefined}>
+        <RedirectBoundary>
+          <RedirectErrorBoundary router={{...}}>
+            <InnerLayoutRouter url="/admin/login" tree={[...]} params={{}} renderTree={{...}} segmentPath={[...]} ...>
+              <SegmentViewNode type="page" pagePath="admin/logi...">
+                <SegmentTrieNode>
+                <ClientPageRoot Component={function AdminLoginPage} serverProvidedParams={{...}}>
+                  <AdminLoginPage params={Promise} searchParams={Promise}>
+                    <div className="min-h-scre...">
+                      <div>
+                      <div className="mt-8 sm:mx...">
+                        <Suspense fallback={<div>}>
+                          <LoginForm>
+                            <div
+                              className="bg-white py-8 px-6 shadow-2xl rounded-2xl sm:px-10 border border-slate-100"
+-                             bis_skin_checked="1"
+                            >
+              ...
+            ...
+
+[ERROR] A tree hydrated but some attributes of the server rendered HTML didn't match the client properties. This won't be patched up. This can happen if a SSR-ed Client Component used:
+
+- A server/client branch `if (typeof window !== 'undefined')`.
+- Variable input such as `Date.now()` or `Math.random()` which changes each time it's called.
+- Date formatting in a user's locale which doesn't match the server.
+- External changing data without sending a snapshot of it along with the HTML.
+- Invalid HTML tag nesting.
+
+It can also happen if the client has a browser extension installed which messes with the HTML before React loaded.
+
+%s%s https://react.dev/link/hydration-mismatch 
+
+  ...
+    <LoadingBoundary name="login/" loading={null}>
+      <HTTPAccessFallbackBoundary notFound={undefined} forbidden={undefined} unauthorized={undefined}>
+        <RedirectBoundary>
+          <RedirectErrorBoundary router={{...}}>
+            <InnerLayoutRouter url="/admin/login" tree={[...]} params={{}} renderTree={{...}} segmentPath={[...]} ...>
+              <SegmentViewNode type="page" pagePath="admin/logi...">
+                <SegmentTrieNode>
+                <ClientPageRoot Component={function AdminLoginPage} serverProvidedParams={{...}}>
+                  <AdminLoginPage params={Promise} searchParams={Promise}>
+                    <div className="min-h-scre...">
+                      <div>
+                      <div className="mt-8 sm:mx...">
+                        <Suspense fallback={<div>}>
+                          <LoginForm>
+                            <div
+                              className="bg-white py-8 px-6 shadow-2xl rounded-2xl sm:px-10 border border-slate-100"
+-                             bis_skin_checked="1"
+                            >
+              ...
+            ...

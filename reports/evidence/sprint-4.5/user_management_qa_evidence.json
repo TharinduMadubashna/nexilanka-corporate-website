@@ -1,0 +1,157 @@
+{
+  "timestamp": "2026-11-18T17:28:19.353Z",
+  "total": 21,
+  "passed": 21,
+  "failed": 0,
+  "successRate": "100.0%",
+  "verdict": "PASS",
+  "checks": [
+    {
+      "requirement": "REQ-1",
+      "testId": "TC-NO-PUBLIC-REG",
+      "name": "Public Self-Registration Endpoints Completely Disabled (No 200 Form)",
+      "status": "PASS",
+      "details": "Probed endpoints returned 404 or redirect: {\"/register\":404,\"/api/register\":404,\"/api/auth/register\":404,\"/admin/register\":307,\"/api/admin/register\":404}"
+    },
+    {
+      "requirement": "REQ-2",
+      "testId": "TC-SUPERADMIN-EXISTS",
+      "name": "Super Admin Account Verified in SQLite",
+      "status": "PASS",
+      "details": "User ID: 1, Role: super_admin, Active: 1"
+    },
+    {
+      "requirement": "REQ-2",
+      "testId": "TC-SCRYPT-HASHING",
+      "name": "Super Admin Uses Cryptographic scrypt Password Hash",
+      "status": "PASS",
+      "details": "Hash algorithm: scrypt (16-byte salt, cost N=16384)"
+    },
+    {
+      "requirement": "REQ-5",
+      "testId": "TC-EDITOR-GET-USERS-403",
+      "name": "Editor Forbidden from Listing Admin Users (HTTP 403)",
+      "status": "PASS",
+      "details": "HTTP 403 Forbidden returned"
+    },
+    {
+      "requirement": "REQ-5",
+      "testId": "TC-EDITOR-POST-USER-403",
+      "name": "Editor Forbidden from Creating Super Admin Accounts (HTTP 403)",
+      "status": "PASS",
+      "details": "HTTP 403 Forbidden returned"
+    },
+    {
+      "requirement": "REQ-5",
+      "testId": "TC-EDITOR-PATCH-PERMS-403",
+      "name": "Editor Forbidden from Modifying Permissions (HTTP 403)",
+      "status": "PASS",
+      "details": "HTTP 403 Forbidden returned"
+    },
+    {
+      "requirement": "REQ-4",
+      "testId": "TC-UNAUTH-USERS-401",
+      "name": "Unauthenticated Access to User Management Rejected (HTTP 401)",
+      "status": "PASS",
+      "details": "HTTP 401 Unauthorized returned"
+    },
+    {
+      "requirement": "REQ-4",
+      "testId": "TC-SUPERADMIN-GET-USERS",
+      "name": "Super Admin Permitted Access to List Admin Users",
+      "status": "PASS",
+      "details": "HTTP 200 OK, retrieved 4 user records"
+    },
+    {
+      "requirement": "REQ-6",
+      "testId": "TC-NO-PASSWORD-HASH-LEAK",
+      "name": "User List API Does Not Expose Password Hashes",
+      "status": "PASS",
+      "details": "password_hash strictly omitted from response"
+    },
+    {
+      "requirement": "REQ-6",
+      "testId": "TC-USER-CREATE-CSRF",
+      "name": "User Creation Without Valid CSRF Token Rejected (HTTP 403)",
+      "status": "PASS",
+      "details": "HTTP 403 Forbidden returned"
+    },
+    {
+      "requirement": "REQ-6",
+      "testId": "TC-WEAK-PASSWORD-REJECT",
+      "name": "Weak Password Rejected with HTTP 400 Bad Request",
+      "status": "PASS",
+      "details": "HTTP 400 Bad Request: Rejected"
+    },
+    {
+      "requirement": "REQ-3",
+      "testId": "TC-USER-CREATE-SUCCESS",
+      "name": "Super Admin Provisions New Admin User (HTTP 201)",
+      "status": "PASS",
+      "details": "User ID 1013 (@qa_tester_98941) provisioned successfully"
+    },
+    {
+      "requirement": "REQ-3",
+      "testId": "TC-DUPLICATE-USER-409",
+      "name": "Duplicate Username/Email Creation Rejected (HTTP 409)",
+      "status": "PASS",
+      "details": "HTTP 409 Conflict returned"
+    },
+    {
+      "requirement": "REQ-6",
+      "testId": "TC-NEW-USER-AUTH",
+      "name": "Newly Created User Successfully Authenticates via Login API",
+      "status": "PASS",
+      "details": "HTTP 200 OK, Session issued for @qa_tester_98941"
+    },
+    {
+      "requirement": "REQ-4",
+      "testId": "TC-USER-DEACTIVATE",
+      "name": "Super Admin Deactivates Admin Account (HTTP 200)",
+      "status": "PASS",
+      "details": "HTTP 200 OK, isActive set to 0"
+    },
+    {
+      "requirement": "REQ-4",
+      "testId": "TC-DEACTIVATED-LOGIN-BLOCKED",
+      "name": "Deactivated Account Login Strictly Blocked (HTTP 401/403, No Token Issued)",
+      "status": "PASS",
+      "details": "HTTP 401 Rejected, Session cookie: None"
+    },
+    {
+      "requirement": "REQ-4",
+      "testId": "TC-USER-REACTIVATE",
+      "name": "Super Admin Reactivates Admin Account (HTTP 200)",
+      "status": "PASS",
+      "details": "HTTP 200 OK, isActive restored to 1"
+    },
+    {
+      "requirement": "REQ-4",
+      "testId": "TC-SELF-DEACTIVATE-GUARD",
+      "name": "Self-Deactivation by Super Admin Strictly Blocked (HTTP 403)",
+      "status": "PASS",
+      "details": "HTTP 403 Forbidden: SELF_DEACTIVATION_PREVENTED"
+    },
+    {
+      "requirement": "REQ-6",
+      "testId": "TC-AUDIT-USER-ACTIONS",
+      "name": "Audit Trail Captures USER_CREATED, USER_DEACTIVATED & USER_ACTIVATED",
+      "status": "PASS",
+      "details": "Audit records verified: CREATED (true), DEACTIVATED (true), ACTIVATED (true)"
+    },
+    {
+      "requirement": "REQ-7",
+      "testId": "TC-UI-USERS-SSR",
+      "name": "Admin Users UI Route (/admin/users) Renders with HTTP 200 OK",
+      "status": "PASS",
+      "details": "HTTP 200 OK, Roster view rendered"
+    },
+    {
+      "requirement": "REQ-7",
+      "testId": "TC-UI-SIDEBAR-LINK",
+      "name": "Admin Navigation Sidebar Contains Link to /admin/users",
+      "status": "PASS",
+      "details": "Navigation item \"Admin Users & Access\" verified in layout"
+    }
+  ]
+}

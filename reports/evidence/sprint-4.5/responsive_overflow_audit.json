@@ -1,0 +1,90 @@
+{
+  "timestamp": "2026-11-18T02:32:59.010Z",
+  "allZeroOverflow": true,
+  "overflowResults": [
+    {
+      "target": "admin_settings",
+      "path": "/admin/settings",
+      "viewport": "desktop_1280x800",
+      "overflowPx": 0,
+      "status": "PASS"
+    },
+    {
+      "target": "admin_settings",
+      "path": "/admin/settings",
+      "viewport": "tablet_768x1024",
+      "overflowPx": 0,
+      "status": "PASS"
+    },
+    {
+      "target": "admin_settings",
+      "path": "/admin/settings",
+      "viewport": "mobile_375x812",
+      "overflowPx": 0,
+      "status": "PASS"
+    },
+    {
+      "target": "admin_audit",
+      "path": "/admin/audit",
+      "viewport": "desktop_1280x800",
+      "overflowPx": 0,
+      "status": "PASS"
+    },
+    {
+      "target": "admin_audit",
+      "path": "/admin/audit",
+      "viewport": "tablet_768x1024",
+      "overflowPx": 0,
+      "status": "PASS"
+    },
+    {
+      "target": "admin_audit",
+      "path": "/admin/audit",
+      "viewport": "mobile_375x812",
+      "overflowPx": 0,
+      "status": "PASS"
+    },
+    {
+      "target": "public_home",
+      "path": "/",
+      "viewport": "desktop_1280x800",
+      "overflowPx": 0,
+      "status": "PASS"
+    },
+    {
+      "target": "public_home",
+      "path": "/",
+      "viewport": "tablet_768x1024",
+      "overflowPx": 0,
+      "status": "PASS"
+    },
+    {
+      "target": "public_home",
+      "path": "/",
+      "viewport": "mobile_375x812",
+      "overflowPx": 0,
+      "status": "PASS"
+    },
+    {
+      "target": "public_contact",
+      "path": "/contact",
+      "viewport": "desktop_1280x800",
+      "overflowPx": 0,
+      "status": "PASS"
+    },
+    {
+      "target": "public_contact",
+      "path": "/contact",
+      "viewport": "tablet_768x1024",
+      "overflowPx": 0,
+      "status": "PASS"
+    },
+    {
+      "target": "public_contact",
+      "path": "/contact",
+      "viewport": "mobile_375x812",
+      "overflowPx": 0,
+      "status": "PASS"
+    }
+  ]
+}

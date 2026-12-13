@@ -1,0 +1,27 @@
+{
+  "status": 200,
+  "headers": {
+    "connection": "keep-alive",
+    "content-encoding": "gzip",
+    "content-type": "application/json",
+    "date": "Sat, 14 Nov 2026 19:40:19 GMT",
+    "keep-alive": "timeout=5",
+    "set-cookie": "nexilanka_admin_session=; Path=/; Expires=Thu, 01 Jan 1970 00:00:00 GMT; Secure; HttpOnly; SameSite=lax",
+    "transfer-encoding": "chunked",
+    "vary": "rsc, next-router-state-tree, next-router-prefetch, next-router-segment-prefetch, Accept-Encoding"
+  },
+  "body": {
+    "success": true,
+    "message": "Logged out successfully"
+  },
+  "setCookie": "nexilanka_admin_session=; Path=/; Expires=Thu, 01 Jan 1970 00:00:00 GMT; Secure; HttpOnly; SameSite=lax",
+  "durationMs": 5,
+  "request": {
+    "url": "http://127.0.0.1:3001/api/admin/auth/logout",
+    "method": "POST",
+    "headers": {
+      "x-csrf-token": "1de6e5d9f9535daa2199bfef3463a9b6e73425e2cc314386",
+      "Cookie": "nexilanka_admin_session=eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiIyIiwidXNlcm5hbWUiOiJ0ZXN0ZWRpdG9yIiwiZW1haWwiOiJlZGl0b3JAbmV4aWxhbmthLmxrIiwiZnVsbE5hbWUiOiJUZXN0IENvbnRlbnQgRWRpdG9yIiwicm9sZSI6ImVkaXRvciIsInRva2VuVmVyc2lvbiI6MywibXVzdENoYW5nZVBhc3N3b3JkIjowLCJjc3JmVG9rZW4iOiIxZGU2ZTVkOWY5NTM1ZGFhMjE5OWJmZWYzNDYzYTliNmU3MzQyNWUyY2MzMTQzODYiLCJpYXQiOjE3OTQ2ODUyMTksImV4cCI6MTc5NDcxNDAxOX0.e-PRaHVP3XE7PMLQOjPsPHyXy0j14C1naeiSo3XoYXI"
+    }
+  }
+}

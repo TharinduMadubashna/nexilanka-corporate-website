@@ -1,0 +1,652 @@
+{
+  "timestamp": "2026-11-20T12:20:18.206Z",
+  "pages": {
+    "home": {
+      "title": "Homepage",
+      "slug": "",
+      "viewports": {
+        "mobile_375x812": {
+          "screenshot": "audit_home_mobile_375x812.png",
+          "width": 375,
+          "height": 812
+        },
+        "tablet_768x1024": {
+          "screenshot": "audit_home_tablet_768x1024.png",
+          "width": 768,
+          "height": 1024
+        },
+        "desktop_1280x800": {
+          "screenshot": "audit_home_desktop_1280x800.png",
+          "width": 1280,
+          "height": 800
+        },
+        "large_desktop_1440x900": {
+          "screenshot": "audit_home_large_desktop_1440x900.png",
+          "width": 1440,
+          "height": 900
+        }
+      },
+      "sections": [
+        {
+          "id": "sec_0",
+          "index": 0,
+          "heading": "Digital Solutions for Forward-Thinking Enterprises",
+          "rect": {
+            "width": 1280,
+            "height": 698,
+            "top": 110
+          },
+          "hasBgImage": true,
+          "bgImage": "linear-gradient(rgba(239, 246, 255, 0.7), rgb(255, 255, 255), rgb(248, 250, 252))",
+          "bgColor": "rgba(0, 0, 0, 0)",
+          "imagesCount": 0,
+          "images": [],
+          "videosCount": 0,
+          "videos": [],
+          "hasAnimationClass": false,
+          "dataset": {},
+          "classes": [
+            "relative",
+            "overflow-hidden",
+            "bg-gradient-to-b",
+            "from-blue-50/70",
+            "via-white",
+            "to-brand-bg",
+            "pt-16",
+            "pb-28",
+            "border-b",
+            "border-slate-200"
+          ]
+        },
+        {
+          "id": "sec_1",
+          "index": 1,
+          "heading": "Specialized Enterprise Technology Services",
+          "rect": {
+            "width": 1280,
+            "height": 1259,
+            "top": 920
+          },
+          "hasBgImage": false,
+          "bgImage": null,
+          "bgColor": "rgba(0, 0, 0, 0)",
+          "imagesCount": 0,
+          "images": [],
+          "videosCount": 0,
+          "videos": [],
+          "hasAnimationClass": false,
+          "dataset": {},
+          "classes": [
+            "relative",
+            "overflow-hidden",
+            "max-w-7xl",
+            "mx-auto",
+            "px-4",
+            "sm:px-6",
+            "lg:px-8",
+            "space-y-12"
+          ]
+        },
+        {
+          "id": "sec_2",
+          "index": 2,
+          "heading": "Interactive Service Package Explorer",
+          "rect": {
+            "width": 1280,
+            "height": 999,
+            "top": 2290
+          },
+          "hasBgImage": false,
+          "bgImage": null,
+          "bgColor": "rgba(0, 0, 0, 0)",
+          "imagesCount": 0,
+          "images": [],
+          "videosCount": 0,
+          "videos": [],
+          "hasAnimationClass": false,
+          "dataset": {},
+          "classes": [
+            "max-w-7xl",
+            "mx-auto",
+            "px-4",
+            "sm:px-6",
+            "lg:px-8",
+            "space-y-12"
+          ]
+        },
+        {
+          "id": "sec_3",
+          "index": 3,
+          "heading": "Engineered for Performance & Scalability",
+          "rect": {
+            "width": 1280,
+            "height": 2023,
+            "top": 3401
+          },
+          "hasBgImage": false,
+          "bgImage": null,
+          "bgColor": "rgba(0, 0, 0, 0)",
+          "imagesCount": 0,
+          "images": [],
+          "videosCount": 0,
+          "videos": [],
+          "hasAnimationClass": false,
+          "dataset": {},
+          "classes": [
+            "relative",
+            "overflow-hidden",
+            "max-w-7xl",
+            "mx-auto",
+            "px-4",
+            "sm:px-6",
+            "lg:px-8",
+            "space-y-12"
+          ]
+        },
+        {
+          "id": "sec_4",
+          "index": 4,
+          "heading": "Built on Integrity, Reliability, and Engineering Rigor",
+          "rect": {
+            "width": 1280,
+            "height": 500,
+            "top": 5536
+          },
+          "hasBgImage": false,
+          "bgImage": null,
+          "bgColor": "rgba(0, 0, 0, 0)",
+          "imagesCount": 0,
+          "images": [],
+          "videosCount": 0,
+          "videos": [],
+          "hasAnimationClass": false,
+          "dataset": {},
+          "classes": [
+            "max-w-7xl",
+            "mx-auto",
+            "px-4",
+            "sm:px-6",
+            "lg:px-8"
+          ]
+        },
+        {
+          "id": "sec_5",
+          "index": 5,
+          "heading": "Numbers That Reflect Our Commitment",
+          "rect": {
+            "width": 1280,
+            "height": 303,
+            "top": 6148
+          },
+          "hasBgImage": false,
+          "bgImage": null,
+          "bgColor": "rgba(0, 0, 0, 0)",
+          "imagesCount": 0,
+          "images": [],
+          "videosCount": 0,
+          "videos": [],
+          "hasAnimationClass": false,
+          "dataset": {},
+          "classes": [
+            "relative",
+            "overflow-hidden",
+            "max-w-7xl",
+            "mx-auto",
+            "px-4",
+            "sm:px-6",
+            "lg:px-8",
+            "space-y-8"
+          ]
+        },
+        {
+          "id": "consultation-form",
+          "index": 6,
+          "heading": "Ready to Transform Your Digital Infrastructure?",
+          "rect": {
+            "width": 896,
+            "height": 779,
+            "top": 6563
+          },
+          "hasBgImage": false,
+          "bgImage": null,
+          "bgColor": "rgba(0, 0, 0, 0)",
+          "imagesCount": 0,
+          "images": [],
+          "videosCount": 0,
+          "videos": [],
+          "hasAnimationClass": false,
+          "dataset": {},
+          "classes": [
+            "max-w-4xl",
+            "mx-auto",
+            "px-4",
+            "sm:px-6",
+            "lg:px-8"
+          ]
+        }
+      ],
+      "brokenImagesCount": 0,
+      "hasHorizontalOverflow": false
+    },
+    "about": {
+      "title": "About Us",
+      "slug": "about",
+      "viewports": {
+        "mobile_375x812": {
+          "screenshot": "audit_about_mobile_375x812.png",
+          "width": 375,
+          "height": 812
+        },
+        "tablet_768x1024": {
+          "screenshot": "audit_about_tablet_768x1024.png",
+          "width": 768,
+          "height": 1024
+        },
+        "desktop_1280x800": {
+          "screenshot": "audit_about_desktop_1280x800.png",
+          "width": 1280,
+          "height": 800
+        },
+        "large_desktop_1440x900": {
+          "screenshot": "audit_about_large_desktop_1440x900.png",
+          "width": 1440,
+          "height": 900
+        }
+      },
+      "sections": [],
+      "brokenImagesCount": 0,
+      "hasHorizontalOverflow": false
+    },
+    "services": {
+      "title": "Services",
+      "slug": "services",
+      "viewports": {
+        "mobile_375x812": {
+          "screenshot": "audit_services_mobile_375x812.png",
+          "width": 375,
+          "height": 812
+        },
+        "tablet_768x1024": {
+          "screenshot": "audit_services_tablet_768x1024.png",
+          "width": 768,
+          "height": 1024
+        },
+        "desktop_1280x800": {
+          "screenshot": "audit_services_desktop_1280x800.png",
+          "width": 1280,
+          "height": 800
+        },
+        "large_desktop_1440x900": {
+          "screenshot": "audit_services_large_desktop_1440x900.png",
+          "width": 1440,
+          "height": 900
+        }
+      },
+      "sections": [
+        {
+          "id": "web-development",
+          "index": 0,
+          "heading": "Web Development & Engineering",
+          "rect": {
+            "width": 1216,
+            "height": 1117,
+            "top": 650
+          },
+          "hasBgImage": false,
+          "bgImage": null,
+          "bgColor": "rgb(255, 255, 255)",
+          "imagesCount": 0,
+          "images": [],
+          "videosCount": 0,
+          "videos": [],
+          "hasAnimationClass": false,
+          "dataset": {},
+          "classes": [
+            "scroll-mt-36",
+            "bg-white",
+            "rounded-3xl",
+            "border",
+            "border-brand-border",
+            "p-8",
+            "sm:p-12",
+            "shadow-card",
+            "space-y-10"
+          ]
+        },
+        {
+          "id": "digital-marketing",
+          "index": 1,
+          "heading": "Digital Marketing & Growth Strategy",
+          "rect": {
+            "width": 1216,
+            "height": 1130,
+            "top": 1847
+          },
+          "hasBgImage": false,
+          "bgImage": null,
+          "bgColor": "rgb(255, 255, 255)",
+          "imagesCount": 0,
+          "images": [],
+          "videosCount": 0,
+          "videos": [],
+          "hasAnimationClass": false,
+          "dataset": {},
+          "classes": [
+            "scroll-mt-36",
+            "bg-white",
+            "rounded-3xl",
+            "border",
+            "border-brand-border",
+            "p-8",
+            "sm:p-12",
+            "shadow-card",
+            "space-y-10"
+          ]
+        },
+        {
+          "id": "graphic-design",
+          "index": 2,
+          "heading": "Graphic Design & Brand Identity",
+          "rect": {
+            "width": 1216,
+            "height": 1058,
+            "top": 3056
+          },
+          "hasBgImage": false,
+          "bgImage": null,
+          "bgColor": "rgb(255, 255, 255)",
+          "imagesCount": 0,
+          "images": [],
+          "videosCount": 0,
+          "videos": [],
+          "hasAnimationClass": false,
+          "dataset": {},
+          "classes": [
+            "scroll-mt-36",
+            "bg-white",
+            "rounded-3xl",
+            "border",
+            "border-brand-border",
+            "p-8",
+            "sm:p-12",
+            "shadow-card",
+            "space-y-10"
+          ]
+        },
+        {
+          "id": "business-email",
+          "index": 3,
+          "heading": "Business Email & Cloud Workspace",
+          "rect": {
+            "width": 1216,
+            "height": 1097,
+            "top": 4194
+          },
+          "hasBgImage": false,
+          "bgImage": null,
+          "bgColor": "rgb(255, 255, 255)",
+          "imagesCount": 0,
+          "images": [],
+          "videosCount": 0,
+          "videos": [],
+          "hasAnimationClass": false,
+          "dataset": {},
+          "classes": [
+            "scroll-mt-36",
+            "bg-white",
+            "rounded-3xl",
+            "border",
+            "border-brand-border",
+            "p-8",
+            "sm:p-12",
+            "shadow-card",
+            "space-y-10"
+          ]
+        },
+        {
+          "id": "it-cloud",
+          "index": 4,
+          "heading": "IT Infrastructure & Cloud Solutions",
+          "rect": {
+            "width": 1216,
+            "height": 1074,
+            "top": 5371
+          },
+          "hasBgImage": false,
+          "bgImage": null,
+          "bgColor": "rgb(255, 255, 255)",
+          "imagesCount": 0,
+          "images": [],
+          "videosCount": 0,
+          "videos": [],
+          "hasAnimationClass": false,
+          "dataset": {},
+          "classes": [
+            "scroll-mt-36",
+            "bg-white",
+            "rounded-3xl",
+            "border",
+            "border-brand-border",
+            "p-8",
+            "sm:p-12",
+            "shadow-card",
+            "space-y-10"
+          ]
+        },
+        {
+          "id": "sec_5",
+          "index": 5,
+          "heading": "Digital Hub — Genuine Digital Licenses & Subscriptions",
+          "rect": {
+            "width": 1216,
+            "height": 377,
+            "top": 6541
+          },
+          "hasBgImage": true,
+          "bgImage": "linear-gradient(to right bottom, rgb(33, 44, 47), rgb(15, 23, 42), rgb(0, 0, 0))",
+          "bgColor": "rgba(0, 0, 0, 0)",
+          "imagesCount": 0,
+          "images": [],
+          "videosCount": 0,
+          "videos": [],
+          "hasAnimationClass": false,
+          "dataset": {},
+          "classes": [
+            "bg-gradient-to-br",
+            "from-brand-dark",
+            "via-slate-900",
+            "to-black",
+            "text-white",
+            "rounded-3xl",
+            "p-8",
+            "sm:p-12",
+            "shadow-2xl",
+            "relative"
+          ]
+        }
+      ],
+      "brokenImagesCount": 0,
+      "hasHorizontalOverflow": false
+    },
+    "portfolio": {
+      "title": "Portfolio",
+      "slug": "portfolio",
+      "viewports": {
+        "mobile_375x812": {
+          "screenshot": "audit_portfolio_mobile_375x812.png",
+          "width": 375,
+          "height": 812
+        },
+        "tablet_768x1024": {
+          "screenshot": "audit_portfolio_tablet_768x1024.png",
+          "width": 768,
+          "height": 1024
+        },
+        "desktop_1280x800": {
+          "screenshot": "audit_portfolio_desktop_1280x800.png",
+          "width": 1280,
+          "height": 800
+        },
+        "large_desktop_1440x900": {
+          "screenshot": "audit_portfolio_large_desktop_1440x900.png",
+          "width": 1440,
+          "height": 900
+        }
+      },
+      "sections": [
+        {
+          "id": "sec_0",
+          "index": 0,
+          "heading": "Transform Your Enterprise Presence Today",
+          "rect": {
+            "width": 1216,
+            "height": 368,
+            "top": 5226
+          },
+          "hasBgImage": true,
+          "bgImage": "linear-gradient(to right bottom, rgb(33, 44, 47), rgb(15, 23, 42))",
+          "bgColor": "rgba(0, 0, 0, 0)",
+          "imagesCount": 0,
+          "images": [],
+          "videosCount": 0,
+          "videos": [],
+          "hasAnimationClass": false,
+          "dataset": {},
+          "classes": [
+            "bg-gradient-to-br",
+            "from-brand-dark",
+            "to-slate-900",
+            "text-white",
+            "rounded-3xl",
+            "p-8",
+            "sm:p-14",
+            "text-center",
+            "space-y-6",
+            "shadow-2xl"
+          ]
+        }
+      ],
+      "brokenImagesCount": 0,
+      "hasHorizontalOverflow": false
+    },
+    "products": {
+      "title": "Products",
+      "slug": "products",
+      "viewports": {
+        "mobile_375x812": {
+          "screenshot": "audit_products_mobile_375x812.png",
+          "width": 375,
+          "height": 812
+        },
+        "tablet_768x1024": {
+          "screenshot": "audit_products_tablet_768x1024.png",
+          "width": 768,
+          "height": 1024
+        },
+        "desktop_1280x800": {
+          "screenshot": "audit_products_desktop_1280x800.png",
+          "width": 1280,
+          "height": 800
+        },
+        "large_desktop_1440x900": {
+          "screenshot": "audit_products_large_desktop_1440x900.png",
+          "width": 1440,
+          "height": 900
+        }
+      },
+      "sections": [],
+      "brokenImagesCount": 0,
+      "hasHorizontalOverflow": false
+    },
+    "insights": {
+      "title": "Insights",
+      "slug": "insights",
+      "viewports": {
+        "mobile_375x812": {
+          "screenshot": "audit_insights_mobile_375x812.png",
+          "width": 375,
+          "height": 812
+        },
+        "tablet_768x1024": {
+          "screenshot": "audit_insights_tablet_768x1024.png",
+          "width": 768,
+          "height": 1024
+        },
+        "desktop_1280x800": {
+          "screenshot": "audit_insights_desktop_1280x800.png",
+          "width": 1280,
+          "height": 800
+        },
+        "large_desktop_1440x900": {
+          "screenshot": "audit_insights_large_desktop_1440x900.png",
+          "width": 1440,
+          "height": 900
+        }
+      },
+      "sections": [],
+      "brokenImagesCount": 0,
+      "hasHorizontalOverflow": false
+    },
+    "careers": {
+      "title": "Careers",
+      "slug": "careers",
+      "viewports": {
+        "mobile_375x812": {
+          "screenshot": "audit_careers_mobile_375x812.png",
+          "width": 375,
+          "height": 812
+        },
+        "tablet_768x1024": {
+          "screenshot": "audit_careers_tablet_768x1024.png",
+          "width": 768,
+          "height": 1024
+        },
+        "desktop_1280x800": {
+          "screenshot": "audit_careers_desktop_1280x800.png",
+          "width": 1280,
+          "height": 800
+        },
+        "large_desktop_1440x900": {
+          "screenshot": "audit_careers_large_desktop_1440x900.png",
+          "width": 1440,
+          "height": 900
+        }
+      },
+      "sections": [],
+      "brokenImagesCount": 0,
+      "hasHorizontalOverflow": false
+    },
+    "contact": {
+      "title": "Contact",
+      "slug": "contact",
+      "viewports": {
+        "mobile_375x812": {
+          "screenshot": "audit_contact_mobile_375x812.png",
+          "width": 375,
+          "height": 812
+        },
+        "tablet_768x1024": {
+          "screenshot": "audit_contact_tablet_768x1024.png",
+          "width": 768,
+          "height": 1024
+        },
+        "desktop_1280x800": {
+          "screenshot": "audit_contact_desktop_1280x800.png",
+          "width": 1280,
+          "height": 800
+        },
+        "large_desktop_1440x900": {
+          "screenshot": "audit_contact_large_desktop_1440x900.png",
+          "width": 1440,
+          "height": 900
+        }
+      },
+      "sections": [],
+      "brokenImagesCount": 0,
+      "hasHorizontalOverflow": false
+    }
+  },
+  "mediaInventory": [],
+  "motionInventory": [],
+  "defects": []
+}

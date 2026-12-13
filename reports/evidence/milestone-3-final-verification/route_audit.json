@@ -1,0 +1,58 @@
+[
+  {
+    "route": "/",
+    "status": 200,
+    "ok": true,
+    "sizeBytes": 129242,
+    "durationMs": 1175
+  },
+  {
+    "route": "/about",
+    "status": 200,
+    "ok": true,
+    "sizeBytes": 50066,
+    "durationMs": 1132
+  },
+  {
+    "route": "/services",
+    "status": 200,
+    "ok": true,
+    "sizeBytes": 131407,
+    "durationMs": 1126
+  },
+  {
+    "route": "/portfolio",
+    "status": 200,
+    "ok": true,
+    "sizeBytes": 99232,
+    "durationMs": 1125
+  },
+  {
+    "route": "/products",
+    "status": 200,
+    "ok": true,
+    "sizeBytes": 49900,
+    "durationMs": 1123
+  },
+  {
+    "route": "/insights",
+    "status": 200,
+    "ok": true,
+    "sizeBytes": 52735,
+    "durationMs": 1125
+  },
+  {
+    "route": "/careers",
+    "status": 200,
+    "ok": true,
+    "sizeBytes": 49495,
+    "durationMs": 1125
+  },
+  {
+    "route": "/contact",
+    "status": 200,
+    "ok": true,
+    "sizeBytes": 52058,
+    "durationMs": 1124
+  }
+]

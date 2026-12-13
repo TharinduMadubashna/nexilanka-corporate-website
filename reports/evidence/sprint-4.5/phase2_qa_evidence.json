@@ -1,0 +1,87 @@
+{
+  "timestamp": "2026-11-18T15:19:00.045Z",
+  "allPassed": true,
+  "results": [
+    {
+      "id": "TC-PUB-ROUTING",
+      "name": "All 8 Corporate Public Routes Return HTTP 200 OK",
+      "task": "TASK-4.5-04",
+      "status": "PASS",
+      "details": "Checked routes: {\"/\":200,\"/about\":200,\"/services\":200,\"/portfolio\":200,\"/products\":200,\"/insights\":200,\"/careers\":200,\"/contact\":200}",
+      "evidence": {
+        "/": 200,
+        "/about": 200,
+        "/services": 200,
+        "/portfolio": 200,
+        "/products": 200,
+        "/insights": 200,
+        "/careers": 200,
+        "/contact": 200
+      }
+    },
+    {
+      "id": "TC-DEF-07",
+      "name": "Purge of Mock Phone, Email & Badges from Public Layouts (DEF-07)",
+      "task": "TASK-4.5-04",
+      "status": "PASS",
+      "details": "Zero occurrences of mock numbers, mock emails, or demo badges across all 8 routes.",
+      "evidence": {
+        "mockFindingsCount": 0,
+        "mockFindings": []
+      }
+    },
+    {
+      "id": "TC-WA-GUARD",
+      "name": "WhatsApp Floating Widget Strict Inactive Guard",
+      "task": "TASK-4.5-03",
+      "status": "PASS",
+      "details": "Settings whatsapp_widget_active: \"0\", wa.me link in DOM: false",
+      "evidence": {
+        "waActiveInSettings": "0",
+        "hasWaLinkInDom": false
+      }
+    },
+    {
+      "id": "TC-HOMEPAGE-STATS",
+      "name": "Homepage Hero Stats Ribbon Dynamic Rendering (DEF-04)",
+      "task": "TASK-4.5-06",
+      "status": "PASS",
+      "details": "Rendered metrics: Digital Disciplines (true), Web Packages (true)",
+      "evidence": {
+        "hasDigitalDisciplines": true,
+        "hasWebPackages": true
+      }
+    },
+    {
+      "id": "TC-ADMIN-SETTINGS-UI",
+      "name": "Site Settings Admin Management Interface (/admin/settings)",
+      "task": "TASK-4.5-02",
+      "status": "PASS",
+      "details": "HTTP Status: 200",
+      "evidence": {
+        "statusCode": 200
+      }
+    },
+    {
+      "id": "TC-ADMIN-AUDIT-UI",
+      "name": "Security Audit Trail Admin Interface (/admin/audit)",
+      "task": "TASK-4.5-08",
+      "status": "PASS",
+      "details": "HTTP Status: 200",
+      "evidence": {
+        "statusCode": 200
+      }
+    },
+    {
+      "id": "TC-DEF-06",
+      "name": "Admin Dashboard Dynamic Navigation Link Fix (DEF-06)",
+      "task": "TASK-4.5-10",
+      "status": "PASS",
+      "details": "No hardcoded port 3000: true, Has dynamic live site link: true",
+      "evidence": {
+        "hasOldPort3000": false,
+        "hasRelativeLiveLink": true
+      }
+    }
+  ]
+}

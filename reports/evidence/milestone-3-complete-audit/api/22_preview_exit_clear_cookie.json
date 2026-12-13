@@ -1,0 +1,20 @@
+{
+  "status": 307,
+  "headers": {
+    "connection": "keep-alive",
+    "date": "Sat, 14 Nov 2026 19:40:19 GMT",
+    "keep-alive": "timeout=5",
+    "location": "http://localhost:3001/",
+    "set-cookie": "nexilanka_preview_active=; Path=/; Max-Age=0; Secure; HttpOnly; SameSite=lax",
+    "transfer-encoding": "chunked",
+    "vary": "rsc, next-router-state-tree, next-router-prefetch, next-router-segment-prefetch"
+  },
+  "body": "",
+  "setCookie": "nexilanka_preview_active=; Path=/; Max-Age=0; Secure; HttpOnly; SameSite=lax",
+  "durationMs": 5,
+  "request": {
+    "url": "http://127.0.0.1:3001/api/admin/preview/exit?redirect=/",
+    "method": "GET",
+    "headers": {}
+  }
+}

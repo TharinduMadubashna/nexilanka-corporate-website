@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="100%" height="100%">
+  <defs>
+    <linearGradient id="careersBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0B132B"/>
+      <stop offset="60%" stop-color="#003554"/>
+      <stop offset="100%" stop-color="#004B7A"/>
+    </linearGradient>
+    <linearGradient id="whiteboardGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#F1F5F9"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="675" fill="url(#careersBg)"/>
+
+  <!-- Collaborative Agile Whiteboard on Left -->
+  <g transform="translate(80, 80)">
+    <rect width="460" height="380" rx="12" fill="url(#whiteboardGrad)" stroke="#CBD5E1" stroke-width="4"/>
+    <!-- Aluminum tray -->
+    <rect x="20" y="380" width="420" height="12" rx="4" fill="#94A3B8"/>
+
+    <!-- Whiteboard Content: Agile Sprint & Architecture -->
+    <text x="35" y="45" fill="#0F172A" font-family="system-ui, -apple-system, sans-serif" font-size="18" font-weight="700">SPRINT ARCHITECTURE &amp; GROWTH</text>
+    <line x1="35" y1="60" x2="425" y2="60" stroke="#E2E8F0" stroke-width="2"/>
+
+    <!-- Kanban / Sprint Columns -->
+    <rect x="35" y="80" width="115" height="260" rx="6" fill="#F8FAFC" stroke="#E2E8F0"/>
+    <text x="45" y="105" fill="#475569" font-family="system-ui" font-size="12" font-weight="700">DISCOVERY</text>
+    <rect x="43" y="120" width="100" height="45" rx="4" fill="#FEF3C7" stroke="#FDE68A"/>
+    <text x="50" y="142" fill="#92400E" font-family="system-ui" font-size="10" font-weight="600">Enterprise Auth</text>
+    <rect x="43" y="175" width="100" height="45" rx="4" fill="#E0F2FE" stroke="#BAE6FD"/>
+    <text x="50" y="197" fill="#075985" font-family="system-ui" font-size="10" font-weight="600">OCC Protocols</text>
+
+    <rect x="170" y="80" width="115" height="260" rx="6" fill="#F8FAFC" stroke="#E2E8F0"/>
+    <text x="180" y="105" fill="#475569" font-family="system-ui" font-size="12" font-weight="700">IN FLIGHT</text>
+    <rect x="178" y="120" width="100" height="55" rx="4" fill="#DCFCE7" stroke="#BBF7D0"/>
+    <text x="185" y="142" fill="#166534" font-family="system-ui" font-size="10" font-weight="600">Next.js 16 Turbo</text>
+    <text x="185" y="158" fill="#15803D" font-family="system-ui" font-size="9">375px/1440px QA</text>
+
+    <rect x="305" y="80" width="115" height="260" rx="6" fill="#F8FAFC" stroke="#E2E8F0"/>
+    <text x="315" y="105" fill="#475569" font-family="system-ui" font-size="12" font-weight="700">DELIVERED</text>
+    <rect x="313" y="120" width="100" height="45" rx="4" fill="#FFEDD5" stroke="#FED7AA"/>
+    <text x="320" y="142" fill="#C2410C" font-family="system-ui" font-size="10" font-weight="600">Universal Visual</text>
+    <rect x="313" y="175" width="100" height="45" rx="4" fill="#DCFCE7" stroke="#BBF7D0"/>
+    <text x="320" y="197" fill="#166534" font-family="system-ui" font-size="10" font-weight="600">Audit Suite 100%</text>
+  </g>
+
+  <!-- Modern Collaboration Desk (Right) -->
+  <g transform="translate(600, 140)">
+    <!-- Collaboration Desk Table -->
+    <rect x="0" y="180" width="520" height="140" rx="10" fill="#1E293B" stroke="#334155" stroke-width="2"/>
+    <rect x="20" y="200" width="480" height="100" rx="6" fill="#0F172A"/>
+
+    <!-- Laptops open in pair programming -->
+    <!-- Laptop 1 -->
+    <g transform="translate(60, 110)">
+      <rect x="0" y="0" width="150" height="95" rx="6" fill="#334155" stroke="#64748B"/>
+      <rect x="8" y="8" width="134" height="79" rx="4" fill="#030712"/>
+      <path d="M 20 60 L 50 35 L 80 50 L 120 25" fill="none" stroke="#38BDF8" stroke-width="2"/>
+      <rect x="-15" y="95" width="180" height="8" rx="2" fill="#475569"/>
+    </g>
+    <!-- Laptop 2 -->
+    <g transform="translate(300, 110)">
+      <rect x="0" y="0" width="150" height="95" rx="6" fill="#334155" stroke="#64748B"/>
+      <rect x="8" y="8" width="134" height="79" rx="4" fill="#030712"/>
+      <circle cx="75" cy="48" r="22" fill="none" stroke="#FF7A00" stroke-width="2.5"/>
+      <text x="58" y="52" fill="#FF7A00" font-family="monospace" font-size="10" font-weight="bold">REACT</text>
+      <rect x="-15" y="95" width="180" height="8" rx="2" fill="#475569"/>
+    </g>
+
+    <text x="140" y="250" fill="#94A3B8" font-family="system-ui" font-size="12" font-weight="600">COLLABORATIVE ENGINEERING POD</text>
+  </g>
+
+  <!-- Culture Values Banner -->
+  <rect x="80" y="560" width="1040" height="60" rx="10" fill="#030712" fill-opacity="0.8" stroke="#0088CC" stroke-width="1"/>
+  <text x="110" y="595" fill="#FFFFFF" font-family="system-ui, -apple-system, sans-serif" font-size="15" font-weight="700">Engineering Culture at Nexilanka International</text>
+  <text x="110" y="610" fill="#94A3B8" font-family="system-ui, -apple-system, sans-serif" font-size="12">Autonomous teams • Modern TypeScript / Next.js ecosystem • Continuous mentorship &amp; career acceleration</text>
+</svg>

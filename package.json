@@ -1,0 +1,38 @@
+{
+  "name": "nexilanka-corporate-website",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev -p 3001",
+    "build": "next build",
+    "start": "next start -p 3001",
+    "lint": "next lint",
+    "db:migrate": "tsx scripts/migrate-from-static.ts",
+    "db:verify": "tsx scripts/verify-migration.ts",
+    "db:test-backup": "tsx scripts/test-backup-restore.ts"
+  },
+  "dependencies": {
+    "better-sqlite3": "^11.8.1",
+    "clsx": "^2.1.1",
+    "drizzle-orm": "^0.38.3",
+    "jose": "^5.9.6",
+    "libphonenumber-js": "^1.13.16",
+    "lucide-react": "^0.454.0",
+    "next": "16.4.6",
+    "react": "19.2.0",
+    "react-dom": "19.2.0",
+    "tailwind-merge": "^2.5.4"
+  },
+  "devDependencies": {
+    "@types/better-sqlite3": "^7.6.12",
+    "@types/node": "^20.18.0",
+    "@types/react": "19.2.0",
+    "@types/react-dom": "19.2.0",
+    "autoprefixer": "^10.4.20",
+    "drizzle-kit": "^0.30.5",
+    "postcss": "^8.4.47",
+    "tailwindcss": "^3.4.14",
+    "tsx": "^4.19.2",
+    "typescript": "^5.6.3"
+  }
+}

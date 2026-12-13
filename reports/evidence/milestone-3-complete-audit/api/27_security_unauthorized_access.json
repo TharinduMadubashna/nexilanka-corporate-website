@@ -1,0 +1,100 @@
+[
+  {
+    "method": "GET",
+    "path": "/api/admin/auth/me",
+    "status": 401,
+    "expected": 401,
+    "passed": true
+  },
+  {
+    "method": "GET",
+    "path": "/api/admin/sections",
+    "status": 401,
+    "expected": 401,
+    "passed": true
+  },
+  {
+    "method": "GET",
+    "path": "/api/admin/sections/1",
+    "status": 401,
+    "expected": 401,
+    "passed": true
+  },
+  {
+    "method": "PATCH",
+    "path": "/api/admin/sections/1",
+    "status": 401,
+    "expected": 401,
+    "passed": true
+  },
+  {
+    "method": "POST",
+    "path": "/api/admin/sections/1/publish",
+    "status": 401,
+    "expected": 401,
+    "passed": true
+  },
+  {
+    "method": "POST",
+    "path": "/api/admin/sections/1/discard",
+    "status": 401,
+    "expected": 401,
+    "passed": true
+  },
+  {
+    "method": "GET",
+    "path": "/api/admin/sections/1/revisions",
+    "status": 401,
+    "expected": 401,
+    "passed": true
+  },
+  {
+    "method": "POST",
+    "path": "/api/admin/sections/1/rollback",
+    "status": 401,
+    "expected": 401,
+    "passed": true
+  },
+  {
+    "method": "GET",
+    "path": "/api/admin/pages",
+    "status": 401,
+    "expected": 401,
+    "passed": true
+  },
+  {
+    "method": "GET",
+    "path": "/api/admin/pages/1",
+    "status": 401,
+    "expected": 401,
+    "passed": true
+  },
+  {
+    "method": "PUT",
+    "path": "/api/admin/pages/1",
+    "status": 401,
+    "expected": 401,
+    "passed": true
+  },
+  {
+    "method": "POST",
+    "path": "/api/admin/pages/1/publish",
+    "status": 401,
+    "expected": 401,
+    "passed": true
+  },
+  {
+    "method": "POST",
+    "path": "/api/admin/pages/1/discard",
+    "status": 401,
+    "expected": 401,
+    "passed": true
+  },
+  {
+    "method": "POST",
+    "path": "/api/admin/cache/revalidate",
+    "status": 401,
+    "expected": 401,
+    "passed": true
+  }
+]

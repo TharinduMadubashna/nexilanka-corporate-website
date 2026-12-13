@@ -1,0 +1,41 @@
+{
+  "media": {
+    "desktop_1280": {
+      "hasOverflow": false,
+      "scrollWidth": 1265,
+      "clientWidth": 1265,
+      "badElements": []
+    },
+    "tablet_768": {
+      "hasOverflow": false,
+      "scrollWidth": 768,
+      "clientWidth": 768,
+      "badElements": []
+    },
+    "mobile_375": {
+      "hasOverflow": false,
+      "scrollWidth": 375,
+      "clientWidth": 375,
+      "badElements": []
+    }
+  },
+  "inquiries": {
+    "desktop_1280": {
+      "hasOverflow": false,
+      "scrollWidth": 0,
+      "clientWidth": 0
+    },
+    "tablet_768": {
+      "hasOverflow": false,
+      "scrollWidth": 753,
+      "clientWidth": 753,
+      "badElements": []
+    },
+    "mobile_375": {
+      "hasOverflow": false,
+      "scrollWidth": 375,
+      "clientWidth": 375,
+      "badElements": []
+    }
+  }
+}

@@ -1,0 +1,330 @@
+{
+  "executedAt": "2026-11-14T19:40:19.832Z",
+  "totalTests": 31,
+  "passedCount": 31,
+  "failedCount": 0,
+  "results": [
+    {
+      "category": "Authentication",
+      "testName": "Login Invalid Password Rejection",
+      "method": "POST",
+      "endpoint": "/api/admin/auth/login",
+      "status": 401,
+      "expectedStatus": 401,
+      "passed": true,
+      "evidenceFile": "01_auth_login_invalid_credentials.json"
+    },
+    {
+      "category": "Authentication",
+      "testName": "Login Rate Limiting & Account Lockout (5 Failed Attempts -> 429)",
+      "method": "POST",
+      "endpoint": "/api/admin/auth/login",
+      "status": 429,
+      "expectedStatus": 429,
+      "passed": true,
+      "evidenceFile": "01b_auth_login_rate_limiting.json",
+      "details": {
+        "error": "Maximum failed attempts reached. System locked for 15 minutes.",
+        "code": "ACCOUNT_LOCKED",
+        "lockoutRemainingMinutes": 15
+      }
+    },
+    {
+      "category": "Authentication",
+      "testName": "Super Admin Login & Session Issuance",
+      "method": "POST",
+      "endpoint": "/api/admin/auth/login",
+      "status": 200,
+      "expectedStatus": 200,
+      "passed": true,
+      "evidenceFile": "02_auth_login_superadmin_success.json"
+    },
+    {
+      "category": "Authentication",
+      "testName": "Editor Role Login & Session Issuance",
+      "method": "POST",
+      "endpoint": "/api/admin/auth/login",
+      "status": 200,
+      "expectedStatus": 200,
+      "passed": true,
+      "evidenceFile": "03_auth_login_editor_success.json"
+    },
+    {
+      "category": "Authentication",
+      "testName": "Session Identity Verification (Super Admin)",
+      "method": "GET",
+      "endpoint": "/api/admin/auth/me",
+      "status": 200,
+      "expectedStatus": 200,
+      "passed": true,
+      "evidenceFile": "04_auth_me_superadmin.json"
+    },
+    {
+      "category": "Authentication",
+      "testName": "Password Change Mismatch Validation",
+      "method": "POST",
+      "endpoint": "/api/admin/auth/change-password",
+      "status": 400,
+      "expectedStatus": 400,
+      "passed": true,
+      "evidenceFile": "05_auth_change_password_mismatch.json"
+    },
+    {
+      "category": "Authentication",
+      "testName": "Password Change Complexity Enforcement",
+      "method": "POST",
+      "endpoint": "/api/admin/auth/change-password",
+      "status": 400,
+      "expectedStatus": 400,
+      "passed": true,
+      "evidenceFile": "06_auth_change_password_weak_rejection.json"
+    },
+    {
+      "category": "Sections API",
+      "testName": "List All Sections (Across All 8 Pages)",
+      "method": "GET",
+      "endpoint": "/api/admin/sections",
+      "status": 200,
+      "expectedStatus": 200,
+      "passed": true,
+      "evidenceFile": "08_sections_list_all.json"
+    },
+    {
+      "category": "Sections API",
+      "testName": "Get Single Section (Section 1: hero)",
+      "method": "GET",
+      "endpoint": "/api/admin/sections/1",
+      "status": 200,
+      "expectedStatus": 200,
+      "passed": true,
+      "evidenceFile": "09_sections_get_single.json"
+    },
+    {
+      "category": "Sections API",
+      "testName": "Save Section Draft (PATCH)",
+      "method": "PATCH",
+      "endpoint": "/api/admin/sections/1",
+      "status": 200,
+      "expectedStatus": 200,
+      "passed": true,
+      "evidenceFile": "10_sections_patch_save_draft.json"
+    },
+    {
+      "category": "Sections API",
+      "testName": "Publish Section Permission Enforcement (Editor Forbidden: 403)",
+      "method": "POST",
+      "endpoint": "/api/admin/sections/1/publish",
+      "status": 403,
+      "expectedStatus": 403,
+      "passed": true,
+      "evidenceFile": "11_sections_publish_editor_forbidden.json"
+    },
+    {
+      "category": "Sections API",
+      "testName": "Publish Section (Super Admin Authorized)",
+      "method": "POST",
+      "endpoint": "/api/admin/sections/1/publish",
+      "status": 200,
+      "expectedStatus": 200,
+      "passed": true,
+      "evidenceFile": "12_sections_publish_superadmin_success.json"
+    },
+    {
+      "category": "Sections API",
+      "testName": "Discard Section Draft",
+      "method": "POST",
+      "endpoint": "/api/admin/sections/1/discard",
+      "status": 200,
+      "expectedStatus": 200,
+      "passed": true,
+      "evidenceFile": "13_sections_discard_draft.json"
+    },
+    {
+      "category": "Sections API",
+      "testName": "Get Section Revisions History",
+      "method": "GET",
+      "endpoint": "/api/admin/sections/1/revisions",
+      "status": 200,
+      "expectedStatus": 200,
+      "passed": true,
+      "evidenceFile": "14_sections_get_revisions.json"
+    },
+    {
+      "category": "Sections API",
+      "testName": "Rollback Section to Historical Snapshot",
+      "method": "POST",
+      "endpoint": "/api/admin/sections/1/rollback",
+      "status": 200,
+      "expectedStatus": 200,
+      "passed": true,
+      "evidenceFile": "15_sections_rollback.json"
+    },
+    {
+      "category": "Pages API",
+      "testName": "List All 8 Admin Pages with Section Counts",
+      "method": "GET",
+      "endpoint": "/api/admin/pages",
+      "status": 200,
+      "expectedStatus": 200,
+      "passed": true,
+      "evidenceFile": "16_pages_list_all.json"
+    },
+    {
+      "category": "Pages API",
+      "testName": "Get Single Page with Attached Sections",
+      "method": "GET",
+      "endpoint": "/api/admin/pages/1",
+      "status": 200,
+      "expectedStatus": 200,
+      "passed": true,
+      "evidenceFile": "17_pages_get_single.json"
+    },
+    {
+      "category": "Pages API",
+      "testName": "Update Page Metadata Draft (PUT)",
+      "method": "PUT",
+      "endpoint": "/api/admin/pages/1",
+      "status": 200,
+      "expectedStatus": 200,
+      "passed": true,
+      "evidenceFile": "18_pages_update_draft.json"
+    },
+    {
+      "category": "Pages API",
+      "testName": "Publish Page Metadata",
+      "method": "POST",
+      "endpoint": "/api/admin/pages/1/publish",
+      "status": 200,
+      "expectedStatus": 200,
+      "passed": true,
+      "evidenceFile": "19_pages_publish.json"
+    },
+    {
+      "category": "Pages API",
+      "testName": "Discard Page Metadata Draft",
+      "method": "POST",
+      "endpoint": "/api/admin/pages/1/discard",
+      "status": 200,
+      "expectedStatus": 200,
+      "passed": true,
+      "evidenceFile": "20_pages_discard.json"
+    },
+    {
+      "category": "Preview API",
+      "testName": "Initialize Signed Preview Session (POST)",
+      "method": "POST",
+      "endpoint": "/api/admin/preview",
+      "status": 200,
+      "expectedStatus": 200,
+      "passed": true,
+      "evidenceFile": "21_preview_post_token.json"
+    },
+    {
+      "category": "Preview API",
+      "testName": "Exit Preview Mode & Clear Cookie",
+      "method": "GET",
+      "endpoint": "/api/admin/preview/exit",
+      "status": 307,
+      "expectedStatus": 307,
+      "passed": true,
+      "evidenceFile": "22_preview_exit_clear_cookie.json"
+    },
+    {
+      "category": "Cache API",
+      "testName": "Cache Revalidation Role Check (Editor Forbidden: 403)",
+      "method": "POST",
+      "endpoint": "/api/admin/cache/revalidate",
+      "status": 403,
+      "expectedStatus": 403,
+      "passed": true,
+      "evidenceFile": "23_cache_revalidate_editor_forbidden.json"
+    },
+    {
+      "category": "Cache API",
+      "testName": "Cache Revalidation Execution (Super Admin)",
+      "method": "POST",
+      "endpoint": "/api/admin/cache/revalidate",
+      "status": 200,
+      "expectedStatus": 200,
+      "passed": true,
+      "evidenceFile": "24_cache_revalidate_superadmin_success.json"
+    },
+    {
+      "category": "Media API",
+      "testName": "Media Upload Endpoint Existence Check",
+      "method": "POST",
+      "endpoint": "/api/admin/media/upload",
+      "status": 404,
+      "expectedStatus": 404,
+      "passed": true,
+      "evidenceFile": "25_media_upload_check.json",
+      "details": "CONFIRMED NOT IMPLEMENTED (Route directory src/app/api/admin/media/ does not exist)"
+    },
+    {
+      "category": "Concurrency Control",
+      "testName": "Stale Token Collision & OCC 409 Conflict",
+      "method": "PATCH",
+      "endpoint": "/api/admin/sections/1",
+      "status": 409,
+      "expectedStatus": 409,
+      "passed": true,
+      "evidenceFile": "26_concurrency_race_condition.json",
+      "details": "Req1 Status: 200, Req2 Status: 409"
+    },
+    {
+      "category": "Security",
+      "testName": "No-Cookie Authentication Guard (401 across all admin APIs)",
+      "method": "ALL",
+      "endpoint": "/api/admin/*",
+      "status": 401,
+      "expectedStatus": 401,
+      "passed": true,
+      "evidenceFile": "27_security_unauthorized_access.json"
+    },
+    {
+      "category": "Security",
+      "testName": "CSRF Token Enforcement on Mutating Requests",
+      "method": "PATCH",
+      "endpoint": "/api/admin/sections/1",
+      "status": 403,
+      "expectedStatus": 403,
+      "passed": true,
+      "evidenceFile": "28_security_csrf_protection.json"
+    },
+    {
+      "category": "Security",
+      "testName": "Credential & Token Secrecy in Audit Logs",
+      "method": "AUDIT",
+      "endpoint": "admin_audit_logs table",
+      "status": 200,
+      "expectedStatus": 200,
+      "passed": true,
+      "evidenceFile": "29_security_audit_log_secret_check.json"
+    },
+    {
+      "category": "Authentication",
+      "testName": "Session Termination & Cookie Revocation (POST /logout)",
+      "method": "POST",
+      "endpoint": "/api/admin/auth/logout",
+      "status": 200,
+      "expectedStatus": 200,
+      "passed": true,
+      "evidenceFile": "07_auth_logout.json"
+    },
+    {
+      "category": "Data Flow Trace",
+      "testName": "Section Content Synchronization (Draft Isolation & Publish Propagation)",
+      "method": "PATCH+POST",
+      "endpoint": "/api/admin/sections/1",
+      "status": 200,
+      "expectedStatus": 200,
+      "passed": true,
+      "evidenceFile": "30_data_flow_trace_hero.json",
+      "details": {
+        "draftAppearedBeforePub": false,
+        "publishedAppearedInPublic": true,
+        "renderedH1": "Enterprise Technology and Modern Digital Solutions [TRACE-TEST-1794685219743]"
+      }
+    }
+  ]
+}

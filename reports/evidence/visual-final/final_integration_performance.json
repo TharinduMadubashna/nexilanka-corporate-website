@@ -1,0 +1,58 @@
+{
+  "timestamp": "2026-11-19T10:20:32.935Z",
+  "port": 3001,
+  "totalRoutesCaptured": 8,
+  "totalScreenshotsCaptured": 25,
+  "routesPerformance": [
+    {
+      "route": "/",
+      "viewport": "desktop_1280x800",
+      "loadDurationMs": 1694,
+      "status": "PASS"
+    },
+    {
+      "route": "about",
+      "viewport": "desktop_1280x800",
+      "loadDurationMs": 1718,
+      "status": "PASS"
+    },
+    {
+      "route": "services",
+      "viewport": "desktop_1280x800",
+      "loadDurationMs": 1744,
+      "status": "PASS"
+    },
+    {
+      "route": "portfolio",
+      "viewport": "desktop_1280x800",
+      "loadDurationMs": 1819,
+      "status": "PASS"
+    },
+    {
+      "route": "careers",
+      "viewport": "desktop_1280x800",
+      "loadDurationMs": 1671,
+      "status": "PASS"
+    },
+    {
+      "route": "products",
+      "viewport": "desktop_1280x800",
+      "loadDurationMs": 1630,
+      "status": "PASS"
+    },
+    {
+      "route": "insights",
+      "viewport": "desktop_1280x800",
+      "loadDurationMs": 1634,
+      "status": "PASS"
+    },
+    {
+      "route": "contact",
+      "viewport": "desktop_1280x800",
+      "loadDurationMs": 1636,
+      "status": "PASS"
+    }
+  ],
+  "averageRouteLoadMs": 1693,
+  "verdict": "ALL_SYSTEMS_OPERATIONAL_PASS"
+}

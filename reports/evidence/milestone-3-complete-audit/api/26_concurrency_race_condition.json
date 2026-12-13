@@ -1,0 +1,16 @@
+{
+  "req1": {
+    "status": 200,
+    "body": {
+      "success": true,
+      "newConcurrencyToken": "fd1a55ac-d53f-47be-b236-b97afd37d850"
+    }
+  },
+  "req2": {
+    "status": 409,
+    "body": {
+      "error": "CONCURRENCY_CONFLICT: Content has been modified by another administrator. Please reload before saving.",
+      "code": "CONCURRENCY_CONFLICT"
+    }
+  }
+}

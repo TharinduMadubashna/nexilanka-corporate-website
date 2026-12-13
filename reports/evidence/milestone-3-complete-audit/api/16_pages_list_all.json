@@ -1,0 +1,54 @@
+{
+  "status": 200,
+  "totalCount": 8,
+  "pages": [
+    {
+      "id": 1,
+      "slug": "/",
+      "title": "Nexilanka International — Enterprise Digital Engineering",
+      "section_count": 7
+    },
+    {
+      "id": 2,
+      "slug": "/about",
+      "title": "About Us — Nexilanka International",
+      "section_count": 3
+    },
+    {
+      "id": 3,
+      "slug": "/services",
+      "title": "Services — Nexilanka International",
+      "section_count": 2
+    },
+    {
+      "id": 4,
+      "slug": "/careers",
+      "title": "Careers — Nexilanka International",
+      "section_count": 2
+    },
+    {
+      "id": 5,
+      "slug": "/portfolio",
+      "title": "Portfolio & Case Studies — Nexilanka International",
+      "section_count": 2
+    },
+    {
+      "id": 6,
+      "slug": "/products",
+      "title": "Products & Platforms — Nexilanka International",
+      "section_count": 2
+    },
+    {
+      "id": 7,
+      "slug": "/insights",
+      "title": "Insights & Perspectives — Nexilanka International",
+      "section_count": 2
+    },
+    {
+      "id": 8,
+      "slug": "/contact",
+      "title": "Contact Us — Nexilanka International",
+      "section_count": 2
+    }
+  ]
+}

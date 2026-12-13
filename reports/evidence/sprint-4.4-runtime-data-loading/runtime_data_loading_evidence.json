@@ -1,0 +1,161 @@
+{
+  "timestamp": "2026-11-16T16:10:53.533Z",
+  "mediaVerification": {
+    "desktopLoaded": {
+      "cardCount": 4,
+      "badgeText": "4 Files",
+      "isLoadingSpinnerPresent": false,
+      "firstCardAlt": "passwd.png"
+    },
+    "emptyStateVerified": {
+      "isEmptyStateRendered": true,
+      "isLoadingPresent": false,
+      "hasUploadButton": false
+    },
+    "horizontalOverflow": {
+      "desktop": {
+        "hasOverflow": false,
+        "scrollWidth": 1280,
+        "clientWidth": 1280
+      },
+      "tablet": {
+        "hasOverflow": false,
+        "scrollWidth": 768,
+        "clientWidth": 768
+      },
+      "mobile": {
+        "hasOverflow": false,
+        "scrollWidth": 375,
+        "clientWidth": 375
+      }
+    }
+  },
+  "inquiriesVerification": {
+    "desktopLoaded": {
+      "inquiryCardCount": 20,
+      "totalMetric": "37",
+      "newMetric": "0",
+      "isLoadingSpinnerPresent": false,
+      "firstInquiryName": "Rate Test 4"
+    },
+    "modalVerified": {
+      "isModalOpen": true,
+      "hasMessageText": false,
+      "textareaFound": true
+    },
+    "emptyStateVerified": {
+      "isEmptyStateRendered": true,
+      "isLoadingPresent": false
+    },
+    "horizontalOverflow": {
+      "desktop": {
+        "hasOverflow": false,
+        "scrollWidth": 1272,
+        "clientWidth": 1272
+      },
+      "tablet": {
+        "hasOverflow": false,
+        "scrollWidth": 760,
+        "clientWidth": 760
+      },
+      "mobile": {
+        "hasOverflow": false,
+        "scrollWidth": 375,
+        "clientWidth": 375
+      }
+    }
+  },
+  "networkTraceSummary": [
+    {
+      "url": "http://localhost:3001/api/admin/auth/login",
+      "method": "GET",
+      "status": 200,
+      "mime": "application/json"
+    },
+    {
+      "url": "http://localhost:3001/api/admin/auth/me",
+      "method": "GET",
+      "status": 200,
+      "mime": "application/json"
+    },
+    {
+      "url": "http://localhost:3001/api/admin/media?page=1&limit=20",
+      "method": "GET",
+      "status": 200,
+      "mime": "application/json"
+    },
+    {
+      "url": "http://localhost:3001/api/admin/auth/me",
+      "method": "GET",
+      "status": 200,
+      "mime": "application/json"
+    },
+    {
+      "url": "http://localhost:3001/api/admin/media?page=1&limit=20",
+      "method": "GET",
+      "status": 200,
+      "mime": "application/json"
+    },
+    {
+      "url": "http://localhost:3001/api/admin/media?search=png&page=1&limit=20",
+      "method": "GET",
+      "status": 200,
+      "mime": "application/json"
+    },
+    {
+      "url": "http://localhost:3001/api/admin/media?search=nonexistent_search_query_term_xyz_999&page=1&limit=20",
+      "method": "GET",
+      "status": 200,
+      "mime": "application/json"
+    },
+    {
+      "url": "http://localhost:3001/api/admin/auth/me",
+      "method": "GET",
+      "status": 200,
+      "mime": "application/json"
+    },
+    {
+      "url": "http://localhost:3001/api/admin/inquiries?page=1&limit=20",
+      "method": "GET",
+      "status": 200,
+      "mime": "application/json"
+    },
+    {
+      "url": "http://localhost:3001/api/admin/auth/me",
+      "method": "GET",
+      "status": 200,
+      "mime": "application/json"
+    },
+    {
+      "url": "http://localhost:3001/api/admin/inquiries?page=1&limit=20",
+      "method": "GET",
+      "status": 200,
+      "mime": "application/json"
+    },
+    {
+      "url": "http://localhost:3001/api/admin/auth/me",
+      "method": "GET",
+      "status": 200,
+      "mime": "application/json"
+    },
+    {
+      "url": "http://localhost:3001/api/admin/auth/me",
+      "method": "GET",
+      "status": 200,
+      "mime": "application/json"
+    },
+    {
+      "url": "http://localhost:3001/api/admin/auth/me",
+      "method": "GET",
+      "status": 200,
+      "mime": "application/json"
+    },
+    {
+      "url": "http://localhost:3001/api/admin/inquiries?search=nonexistent_customer_query_term_xyz_999&page=1&limit=20",
+      "method": "GET",
+      "status": 200,
+      "mime": "application/json"
+    }
+  ],
+  "consoleLogsSummary": []
+}
